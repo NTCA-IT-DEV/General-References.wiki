@@ -15,6 +15,6 @@ Key links and general documentation references for active and closed projects.
 > * <a href="https://NCTEST/" target="_blank">NTCA eSolutions Hub (Test Environment)</a>
 
 ## eSolutions Hub Video Tutorials
-* <a href="https://esolutions.ntca.org/ target="_blank">eSolutions Registration (Production)</a>
+* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">eSolutions Registration (Production)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">eSolutions Registration -(Test Environment) - Chrome</a>
 
