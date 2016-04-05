@@ -1,5 +1,4 @@
-Key links and general documentation references for active and closed projects.
-
+Links and general documentation references for active and closed projects.
 
 ## Team Services (Team Foundation Server)
 * <a href="https://ntcasystems.visualstudio.com/" target="_blank">NTCA Team Projects</a>
