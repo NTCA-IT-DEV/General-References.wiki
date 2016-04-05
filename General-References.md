@@ -16,5 +16,5 @@ Key links and general documentation references for active and closed projects.
 
 ## eSolutions Hub Video Tutorials
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">eSolutions Registration (Production)</a>
-* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">eSolutions Registration -(Test Environment) - Chrome</a>
+* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">eSolutions Registration (Test Environment) - Chrome</a>
 
