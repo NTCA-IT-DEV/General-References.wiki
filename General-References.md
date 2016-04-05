@@ -6,7 +6,7 @@ Key links and general documentation references for active and closed projects.
 
 
 ## Active Applications
-* <a href="https://esolutions.ntca.org/ target="_blank">NTCA eSolutions Hub (External)</a>
+* <a href="https://esolutions.ntca.org/" target="_blank">NTCA eSolutions Hub (External)</a>
 
 
 > The following links are only accessible through internal networks
