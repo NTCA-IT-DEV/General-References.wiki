@@ -1,6 +1,6 @@
 Links and general documentation references for active and closed projects.
 
-## Team Services (Team Foundation Server)
+## 1. Team Services (Team Foundation Server)
 _Project Management Related Links._ _(Not open to public) Your access credentials is required._
 
 * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_dashboards" target="_blank">Broadband PAC Dashboard</a>
@@ -11,8 +11,8 @@ _Project Management Related Links._ _(Not open to public) Your access credential
 
 
 
-## Active Applications
-**Production**
+## 2. Active Applications
+Production
 > External 
 >* <a href="https://esolutions.ntca.org/" target="_blank">NTCA eSolutions Hub (External)</a>
 
@@ -20,7 +20,7 @@ _Project Management Related Links._ _(Not open to public) Your access credential
 > Internal 
 > * <a href="http://NCPROD/" target="_blank">rPAY (Internal Access Only)</a>
 
-**Development/Testing**
+Development/Testing
 > Internal
 > * <a href="https://NCDEV/" target="_blank">NTCA eSolutions Hub (Development Environment)</a>
 > * <a href="https://NCTEST/" target="_blank">NTCA eSolutions Hub (Test Environment)</a>
@@ -28,7 +28,7 @@ _Project Management Related Links._ _(Not open to public) Your access credential
 
 
 
-## How-To Video Tutorials
+## 3. How-To Video Tutorials
 **eSolutions Hub**
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
