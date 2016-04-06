@@ -35,8 +35,8 @@ Development/Testing
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
 
 **Test Cases (Team Services)**
-* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Login to your Test Case</a>
-* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Start your Test Case</a>
+* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">How-To Login to your Test Case</a>
+* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">How-To Start your Test Case</a>
 
 ## 4. Active Test-Cases
 
