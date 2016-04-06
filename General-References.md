@@ -31,12 +31,12 @@ Development/Testing
 ## 3. How-To Video Tutorials
 **eSolutions Hub**
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
-* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Recover your Account (Public)</a>
+* <a href="https://youtu.be/XODcp5GzmaY" target="_blank">How-To Recover your Account (Public)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
 
 **Test Cases (Team Services)**
-* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">How-To Login to your Test Case</a>
-* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">How-To Start your Test Case</a>
+* <a href="https://youtu.be/WZ8-lw69MUU" target="_blank">How-To Login to your Test Case</a>
+* <a href="https://youtu.be/D3R4nU2prlY" target="_blank">How-To Start your Test Case</a>
 
 ## 4. Active Test-Cases
 
