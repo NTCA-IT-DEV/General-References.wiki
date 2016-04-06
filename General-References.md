@@ -33,8 +33,8 @@ Development/Testing
 
 
 **eSolutions Hub**
-* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
-* <a href="https://youtu.be/XODcp5GzmaY" target="_blank">How-To Recover your Account (Public)</a>
+* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (External)</a>
+* <a href="https://youtu.be/XODcp5GzmaY" target="_blank">How-To Recover your Account (External)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
 * <a href="https://youtu.be/zv1o3pMme6M" target="_blank">How-To Register in eSolutions (Test Environment) - IE10 (Internet Explorer 10)</a>
 
