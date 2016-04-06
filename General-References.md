@@ -29,7 +29,7 @@ Development/Testing
 
 
 ## 3. How-To Video Tutorials
->Video quality is based on your bandwidth speed and they will automatically adjust.  If you are experiencing poor quality please allow time to buffer for the quality to improve.
+>Video quality is based on your bandwidth speed and it will automatically adjust.  If you are experiencing poor quality please allow time to buffer for the quality to improve.
 
 
 **eSolutions Hub**
