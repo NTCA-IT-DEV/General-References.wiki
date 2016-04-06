@@ -1,19 +1,37 @@
 Links and general documentation references for active and closed projects.
 
 ## Team Services (Team Foundation Server)
-* <a href="https://ntcasystems.visualstudio.com/" target="_blank">NTCA Team Projects</a>
+_Project Management Related Links._ _(Not open to public) Your access credentials is required._
+
+* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_dashboards" target="_blank">Broadband PAC Dashboard</a>
+* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/2015%20Surcharge%20Project/_dashboards" target="_blank">rBILL Dashboard</a>
+* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/Retirement%20and%20Savings%20Tracking/_dashboards" target="_blank">rPAY Dashboard</a>
+* <a href="https://ntcasystems.visualstudio.com/DefaultCollection/eSolutions%20Hub/_dashboards" target="_blank">eSolutions Dashboard</a>
+
+
 
 
 ## Active Applications
-* <a href="https://esolutions.ntca.org/" target="_blank">NTCA eSolutions Hub (External)</a>
+**Production**
+> External 
+>* <a href="https://esolutions.ntca.org/" target="_blank">NTCA eSolutions Hub (External)</a>
 
 
-> The following links are only accessible through internal networks
+> Internal 
 > * <a href="http://NCPROD/" target="_blank">rPAY (Internal Access Only)</a>
+
+**Development/Testing**
+> Internal
 > * <a href="https://NCDEV/" target="_blank">NTCA eSolutions Hub (Development Environment)</a>
 > * <a href="https://NCTEST/" target="_blank">NTCA eSolutions Hub (Test Environment)</a>
 
-## eSolutions Hub Video Tutorials
-* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">eSolutions Registration (Production)</a>
-* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">eSolutions Registration (Test Environment) - Chrome</a>
+
+
+
+## How-To Video Tutorials
+**eSolutions Hub**
+* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
+* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
+
+**Test Cases (Team Services)**
 
