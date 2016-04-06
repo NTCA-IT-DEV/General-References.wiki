@@ -1,7 +1,7 @@
 Links and general documentation references for active and closed projects.
 
 ## 1. Team Services (Team Foundation Server)
-_Project Management Related Links._ _(Not open to public) Your access credentials is required._
+_Project Management Related Links._ _(Not open to public) Your access credential is required._
 
 * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_dashboards" target="_blank">Broadband PAC Dashboard</a>
 * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/2015%20Surcharge%20Project/_dashboards" target="_blank">rBILL Dashboard</a>
