@@ -31,10 +31,12 @@ Development/Testing
 ## 3. How-To Video Tutorials
 **eSolutions Hub**
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
+* <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Recover your Account (Public)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
 
 **Test Cases (Team Services)**
-
+* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Login to your Test Case</a>
+* <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Start your Test Case</a>
 
 ## 4. Active Test-Cases
 
