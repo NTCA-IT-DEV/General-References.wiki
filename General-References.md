@@ -41,4 +41,6 @@ Development/Testing
 **Broadband PAC**
 
 > Alpha Testing
-> * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">Sprint-1 Day-1 Alpha Test</a>
+> * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">Sprint-1 Day-1 Alpha Test</a> (Available 04-07-2016)
+> * <a href="" target="_blank">Sprint-1 Day-2 Alpha Test</a> (Available 04-08-2016)
+> * <a href="" target="_blank">Sprint-1 Day-3 Alpha Test</a> (Available 04-11-2016)
