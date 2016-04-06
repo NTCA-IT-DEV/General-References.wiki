@@ -29,6 +29,9 @@ Development/Testing
 
 
 ## 3. How-To Video Tutorials
+>Video quality is based on your bandwidth speed and they will automatically adjust.  If you are experiencing poor quality please allow time to buffer for the quality to improve.
+
+
 **eSolutions Hub**
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
 * <a href="https://youtu.be/XODcp5GzmaY" target="_blank">How-To Recover your Account (Public)</a>
