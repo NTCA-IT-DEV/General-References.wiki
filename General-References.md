@@ -36,6 +36,7 @@ Development/Testing
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (Public)</a>
 * <a href="https://youtu.be/XODcp5GzmaY" target="_blank">How-To Recover your Account (Public)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
+* <a href="https://youtu.be/zv1o3pMme6M" target="_blank">How-To Register in eSolutions (Test Environment) - IE10 (Internet Explorer 10)</a>
 
 **Test Cases (Team Services)**
 * <a href="https://youtu.be/WZ8-lw69MUU" target="_blank">How-To Login to your Test Case</a>
