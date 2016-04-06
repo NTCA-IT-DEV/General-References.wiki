@@ -35,3 +35,10 @@ Development/Testing
 
 **Test Cases (Team Services)**
 
+
+## 4. Active Test-Cases
+
+**Broadband PAC**
+
+> Alpha Testing
+> * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">Sprint-1 Day-1 Alpha Test</a>
