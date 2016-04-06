@@ -38,9 +38,13 @@ Development/Testing
 
 ## 4. Active Test-Cases
 
-**Broadband PAC**
+> Test Cases are accessible using the following account itdevtestuser001@outlook.com, please request the password if you do not have it.
+
+> If this is your first time using or running a test case, please watch the How-To Video tutorials above.
+
+1. **Broadband PAC**
 
 > Alpha Testing
 > * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">Sprint-1 Day-1 Alpha Test</a> (Available 04-07-2016)
-> * <a href="" target="_blank">Sprint-1 Day-2 Alpha Test</a> (Available 04-08-2016)
-> * <a href="" target="_blank">Sprint-1 Day-3 Alpha Test</a> (Available 04-11-2016)
+> * <a href="">Sprint-1 Day-2 Alpha Test</a> (Available 04-08-2016)
+> * <a href="">Sprint-1 Day-3 Alpha Test</a> (Available 04-11-2016)
