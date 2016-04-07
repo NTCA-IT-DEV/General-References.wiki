@@ -1,6 +1,6 @@
 Links and general documentation references for active and closed projects.
 
-# Table of Contents
+### Table of Contents
 1. [Team Services (TFS)](#1-team-services-team-foundation-server)
 2. [Active Applications](#2-active-applications)
 3. [How-To Video Tutorials](#3-how-to-video-tutorials)
