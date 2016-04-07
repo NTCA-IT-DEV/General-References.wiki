@@ -50,7 +50,7 @@ Development/Testing
 
 >**CAUTION** If you are currently logged into visual studio with your other credential, please log out before starting any of the test cases below.  You are required to use the Test Case account above to access your test.
 
->**IMPORTANT** Popups are required for the testing steps page.  Please be mindful of the Popup Block warning, and make sure you allow Popups on the page.
+>**IMPORTANT** Popups are required for the testing steps page.  Please be mindful of the Popup Block warnings, and make sure you allow Popups on the page.
 
 1. **Broadband PAC**
 
