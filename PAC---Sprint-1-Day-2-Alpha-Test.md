@@ -15,6 +15,8 @@
 
 **Updates, Fixes, Features**
 
+>**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
+
 > **ACH Account Create/Update/Delete**
 >* ABA Routing number now accepts leading zero's
 >* ABA Routing number is now masked to 9 digits
