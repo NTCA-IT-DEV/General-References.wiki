@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/_testManagement?planId=2324&suiteId=2325&_a=tests" target"_blank"> Goto Day 2 Test Case</a> 
+### <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/_testManagement?planId=2324&suiteId=2325&_a=tests"> Goto Day 2 Test Case</a> 
 
 
 ### Key Goals: Day 2 Alpha Test
