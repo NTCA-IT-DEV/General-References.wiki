@@ -1,4 +1,4 @@
-### Key Goals:
+### Key Goals: Day 2
 
 * Test ACH Account Create/Update/Delete Functionality
 * Test New/Save Contribution Functionality
