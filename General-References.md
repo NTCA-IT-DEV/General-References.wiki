@@ -74,5 +74,5 @@ Development/Testing
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC---Sprint-1-Day-2-Alpha-Test" target="_blank">Sprint-1 Day-2 Alpha Test</a> (Available 04-08-2016)
 > * Sprint-2 Day 1 Alpha Test
 > * Sprint-2 Day 2 Alpha Test
-> * Sprint-3 Day 3 Alpha Test
+> * Sprint-2 Day 3 Alpha Test
 
