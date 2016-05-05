@@ -26,12 +26,12 @@ _Project Management Related Links._ _(Not open to public) Your access credential
 Production
 > External 
 >* <a href="https://esolutions.ntca.org/" target="_blank">NTCA eSolutions Hub (External)</a>
->* Chanelog
+>* Changelog
 
 
 > Internal 
 > * <a href="http://NCPROD/" target="_blank">rPAY (Internal Access Only)</a>
->* Chanelog
+>* Changelog
 
 Development/Testing
 > Internal
