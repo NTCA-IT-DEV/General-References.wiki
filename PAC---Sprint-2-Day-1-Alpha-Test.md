@@ -22,3 +22,12 @@
 >* ABA Routing number is now masked to 9 digits
 >* User Access Page Encryption
 
+> **New Contribution**
+>* Add Participant Date field validations (Begin/End Dates)
+>* Add Participant Date field updates in current Contribution List
+>* Minimize Page Reload 
+>* Saves Bank account selection
+>* Funding Limit validation
+>* Participant Year-To-Date Contributions
+>* Removes Participants from active list after exceeding funding limit
+
