@@ -65,6 +65,8 @@ Development/Testing
 
 >**IMPORTANT** Popups are required for the testing steps page.  Please be mindful of the Popup Block warnings, and make sure you allow Popups on the page.
 
+>**BROWSER REQUIREMETNS** Chrome browser is recommended but Firefox and IE10+ will also work.
+
 1. **Broadband PAC**
 
 > **Alpha Testing**
