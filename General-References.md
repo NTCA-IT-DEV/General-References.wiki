@@ -59,13 +59,13 @@ Development/Testing
 
 > Test Cases are accessible using the following account itdevtestuser001@outlook.com.  Please request the password from your SCRUM Master.
 
-> If this is your first time using or running a test case, please watch the How-To Video tutorials above.
+>**PRE-REQUISITE:** If this is your first time using or running a test case, please watch the How-To Video tutorials above.
 
->**CAUTION** If you are currently logged into visual studio with another credential, please log out before starting your test cases below.  You are required to use the **Test Case Account** above to access your test.
+>**CAUTION:** If you are currently logged into visual studio with another credential, please log out before starting your test cases below.  You are required to use the **Test Case Account** above to access your test.
 
->**IMPORTANT** Popups are required for the testing steps page.  Please be mindful of the Popup Block warnings, and make sure you allow Popups on the page.
+>**IMPORTANT:** Popups are required for the testing steps page.  Please be mindful of the Popup Block warnings, and make sure you allow Popups on the page.
 
->**BROWSER REQUIREMENTS** Chrome browser is recommended but Firefox and IE10+ will also work.
+>**BROWSER REQUIREMENTS:** Chrome browser is recommended but Firefox and IE10+ will also work.
 
 1. **Broadband PAC**
 
