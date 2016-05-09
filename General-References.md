@@ -67,7 +67,7 @@ Development/Testing
 
 >**BROWSER REQUIREMENTS:** Chrome browser is recommended but Firefox and IE10+ will also work.
 
->**DEFAULT COMPANY:** Test Cases are dependent on member company access, please make sure to set your default companies with the application your testing.
+>**DEFAULT MEMBER COMPANY:** Test Cases are dependent on member company access, please make sure to set your default companies with the application your testing.  Go to your eSolutions Profile page to change default company.
 
 1. **Broadband PAC**
 
