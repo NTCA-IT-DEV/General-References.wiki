@@ -33,4 +33,7 @@
 >* Allows previous CANCELED contribution list
 >* Message posted in previous contribution list for number of participants that potentially exceeds funding limits
 
+> **Summary Page**
+>* Allows members to cancel pending contributions.
+>* Contribution Receipt displays Canceled! or Thank You! message
 
