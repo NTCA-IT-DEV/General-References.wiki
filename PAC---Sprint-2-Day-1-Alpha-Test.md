@@ -32,8 +32,10 @@
 >* Removes Participants from active list after exceeding funding limit
 >* Allows previous CANCELED contribution list
 >* Message posted in previous contribution list for number of participants that potentially exceeds funding limits
+>* User Access Page Encryption
 
 > **Summary Page**
 >* Allows members to cancel pending contributions.
 >* Contribution Receipt displays Canceled! or Thank You! message
+>* User Access Page Encryption
 
