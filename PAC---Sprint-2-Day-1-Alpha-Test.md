@@ -30,4 +30,7 @@
 >* Funding Limit validation
 >* Participant Year-To-Date Contributions
 >* Removes Participants from active list after exceeding funding limit
+>* Allows previous CANCELED contribution list
+>* Message posted in previous contribution list for number of participants that potentially exceeds funding limits
+
 
