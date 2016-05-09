@@ -57,7 +57,7 @@ Development/Testing
 
 ## 4. Active Test-Cases
 
-> Test Cases are accessible using the following account itdevtestuser001@outlook.com, please request the password if you do not have it.
+> Test Cases are accessible using the following account itdevtestuser001@outlook.com.  Please request the password from your SCRUM Master.
 
 > If this is your first time using or running a test case, please watch the How-To Video tutorials above.
 
