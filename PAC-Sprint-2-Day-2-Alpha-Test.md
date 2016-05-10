@@ -14,7 +14,7 @@
 
 **Updates, Fixes, Features**
 
->**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
+>**IMPORTANT:**   Member company contribution records from previous test has been retained.  Your company should contained previous contributions.
 
 > **FIXES From Previous Testing**
 >* IE 10 + (Internet Explorer) Issues
