@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2400&suiteId=2401&_a=tests"> Goto Sprint 2 - Day 2 Test Case</a> 
+### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2421&suiteId=2422&_a=tests"> Goto Sprint 2 - Day 2 Test Case</a> 
 
 
 ### Key Goals: Sprint 2 - Day 2 Alpha Test
