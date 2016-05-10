@@ -3,7 +3,10 @@
 
 ### Key Goals: Sprint 2 - Day 2 Alpha Test
 
-* Test New Contribution Validation
+* Test New Contribution Validation: Annual Limit
+* Test New Contribution Validation: Participant YTD Contribution Status
+* Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
+* Test New Contribution Validation: Active Participant does not containe Participants the reached the annual limits
 * Test Cancel Pending Contribution
 
 
