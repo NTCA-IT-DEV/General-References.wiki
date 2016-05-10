@@ -16,7 +16,7 @@
 
 >**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
 
-> **FIXES From Previous Testing
+> **FIXES From Previous Testing**
 >* IE 10 + (Internet Explorer) Issues
 
 > **ACH Account Create/Update/Delete**
