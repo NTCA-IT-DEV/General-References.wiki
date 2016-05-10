@@ -1,14 +1,10 @@
 ### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2400&suiteId=2401&_a=tests"> Goto Sprint 2 - Day 1 Test Case</a> 
 
 
-### Key Goals: Sprint 2 - Day 1 Alpha Test
+### Key Goals: Sprint 2 - Day 2 Alpha Test
 
-* Re-Test ACH Account Create/Update/Delete Functionality
-* Re-Test New/Save Contribution Functionality
-* Re-Test Delete Single Participant / Empty Contribution List Functionality
-* Re-Test Summary/Receipt Page Functionality
-* Re-Test Email Notification Functionality
-* Re-Test User Access Key Encryption Functionality
+* Test New Contribution Validation
+* Test Cancel Pending Contribution
 
 
 ***
