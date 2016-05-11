@@ -2,7 +2,8 @@
 
 
 ### Key Goals: Sprint 2 - Day 3 Alpha Test
-
+* Re-Test Sprint 2 Day 1 in IE-10+ Browsers
+* Re-Test Sprint 2 Day 2 in IE-10+ Browsers
 * Test New Contribution Validation: Annual Limit
 * Test New Contribution Validation: Participant YTD Contribution Status
 * Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
