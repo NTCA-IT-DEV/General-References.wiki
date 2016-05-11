@@ -27,10 +27,11 @@
 
 >**SPECIFIC BROWSER:** IE-10+ (Internet Explorer 10 or newer) Only
 
->**IMPORTANT:**   Member company contribution records from previous test has been retained.  Your company should contain previous contributions.
+>**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
 
 > **FIXES From Previous Testing**
 >* IE 10 + (Internet Explorer) Issues
+>* Contribution Amount $ is set higher precision of 0.00.
 
 > **ACH Account Create/Update/Delete**
 >* ABA Routing number now accepts leading zero's
