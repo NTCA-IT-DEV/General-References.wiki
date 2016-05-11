@@ -2,8 +2,7 @@
 
 
 ### Key Goals: Sprint 2 - Day 3 Alpha Test
-* **Re-Test Sprint 2 Day 1 Test in IE-10+ Browsers**
-* **Re-Test Sprint 2 Day 2 Test in IE-10+ Browsers**
+* **Use IE Browser 10 or newer for this test**
 
 ####DAY-1
 * Re-Test ACH Account Create/Update/Delete Functionality
