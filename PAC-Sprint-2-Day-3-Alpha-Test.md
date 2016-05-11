@@ -4,6 +4,16 @@
 ### Key Goals: Sprint 2 - Day 3 Alpha Test
 * **Re-Test Sprint 2 Day 1 Test in IE-10+ Browsers**
 * **Re-Test Sprint 2 Day 2 Test in IE-10+ Browsers**
+
+####DAY-1
+* Re-Test ACH Account Create/Update/Delete Functionality
+* Re-Test New/Save Contribution Functionality
+* Re-Test Delete Single Participant / Empty Contribution List Functionality
+* Re-Test Summary/Receipt Page Functionality
+* Re-Test Email Notification Functionality
+* Re-Test User Access Key Encryption Functionality
+
+####DAY-2
 * Test New Contribution Validation: Annual Limit
 * Test New Contribution Validation: Participant YTD Contribution Status
 * Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
