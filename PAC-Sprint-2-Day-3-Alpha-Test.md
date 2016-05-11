@@ -1,0 +1,42 @@
+### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2421&suiteId=2422&_a=tests"> Goto Sprint 2 - Day 2 Test Case</a> 
+
+
+### Key Goals: Sprint 2 - Day 2 Alpha Test
+
+* Test New Contribution Validation: Annual Limit
+* Test New Contribution Validation: Participant YTD Contribution Status
+* Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
+* Test New Contribution Validation: Active Participant does not containe Participants that reached the annual limits
+* Test Cancel Pending Contribution
+
+
+***
+
+**Updates, Fixes, Features**
+
+>**IMPORTANT:**   Member company contribution records from previous test has been retained.  Your company should contain previous contributions.
+
+> **FIXES From Previous Testing**
+>* IE 10 + (Internet Explorer) Issues
+
+> **ACH Account Create/Update/Delete**
+>* ABA Routing number now accepts leading zero's
+>* ABA Routing number is now masked to 9 digits
+>* User Access Page Encryption
+
+> **New Contribution**
+>* Add Participant Date field validations (Begin/End Dates)
+>* Add Participant Date field updates in current Contribution List
+>* Minimize Page Reload 
+>* Saves Bank account selection
+>* Funding Limit validation
+>* Participant Year-To-Date Contributions
+>* Removes Participants from active list after exceeding funding limit
+>* Allows previous CANCELED contribution list
+>* Message posted in previous contribution list for number of participants that potentially exceeds funding limits
+>* User Access Page Encryption
+
+> **Summary Page**
+>* Allows members to cancel pending contributions.
+>* Contribution Receipt displays Canceled! or Thank You! message
+>* User Access Page Encryption
