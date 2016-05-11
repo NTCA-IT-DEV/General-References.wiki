@@ -25,6 +25,7 @@
 
 **Updates, Fixes, Features**
 
+>**SPECIFIC BROWSER:** IE-10+ (Internet Explorer 10 or newer) Only
 >**IMPORTANT:**   Member company contribution records from previous test has been retained.  Your company should contain previous contributions.
 
 > **FIXES From Previous Testing**
