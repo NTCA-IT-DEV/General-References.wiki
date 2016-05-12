@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2439&suiteId=2440&_a=tests"> How-To Setup Exploratory Testing Tool Plugin</a> 
+### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2439&suiteId=2440&_a=tests"> How-To Setup Exploratory Tool Plugin Video Tutorial</a> 
 
 
 ### Key Goals: Sprint 2 - Day 3 Alpha Test
