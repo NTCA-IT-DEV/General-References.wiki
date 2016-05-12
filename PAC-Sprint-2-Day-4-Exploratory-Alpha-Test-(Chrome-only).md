@@ -6,6 +6,8 @@
 
 >**WHAT IS EXPLORATORY TESTING?** It's a adhoc testing with the purpose to find bugs.  Gives testers the opportunity to freely explore the application with purpose of discovering bugs, and using the tool to collectively capture and document findings.
 
+>* Application Test Site : https://ncdev/
+
 ### Key Items: Sprint 2 - Day 4 Exploratory Testing
 
 
