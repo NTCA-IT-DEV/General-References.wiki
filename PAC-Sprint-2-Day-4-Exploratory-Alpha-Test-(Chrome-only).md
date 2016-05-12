@@ -1,9 +1,9 @@
 ### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2439&suiteId=2440&_a=tests"> How-To Setup Exploratory Tool Plugin Video Tutorial</a> 
 
+>**IMPORTANT:**   If this is your first time using this tool, please follow the video tutorial above.  The login credentials for this tool is the same  
+> itdevtestuser001@outlook.com
 
 ### Key Goals: Sprint 2 - Day 4 Exploratory Test
-* **Use IE Browser 10 or newer for this test**
-* **Covers Day-1 and Day-2 Test Cases**
 
 ####DAY-1
 * Re-Test ACH Account Create/Update/Delete Functionality
