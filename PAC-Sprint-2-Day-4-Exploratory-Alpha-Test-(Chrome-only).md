@@ -2,7 +2,8 @@
 
 >**REQUIRED:**   If this is your first time using this tool, please follow the video tutorial above.
 
-> * Login account : itdevtestuser001@outlook.com
+> * Login account : itdevtestuser001@outlook.com 
+
 
 ### Key Items: Sprint 2 - Day 4 Exploratory Testing
 
