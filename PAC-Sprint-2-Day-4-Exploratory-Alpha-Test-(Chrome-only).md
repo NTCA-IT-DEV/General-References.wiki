@@ -25,9 +25,9 @@
 
 **Updates, Fixes, Features**
 
->**SPECIFIC BROWSER:** IE-10+ (Internet Explorer 10 or newer) Only
+>**SPECIFIC BROWSER:** Chrome only
 
->**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
+>**IMPORTANT:**   Member company contribution records from previous test has been retained. Your company should contain previous contributions.
 
 > **FIXES From Previous Testing**
 >* IE 10 + (Internet Explorer) Issues
