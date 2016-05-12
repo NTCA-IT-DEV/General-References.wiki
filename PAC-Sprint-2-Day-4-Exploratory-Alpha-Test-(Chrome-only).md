@@ -4,8 +4,10 @@
 
 > * Login account : itdevtestuser001@outlook.com 
 
+>**WHAT IS EXPLORATORY TESTING?** It's a adhoc testing with the purpose to find bugs.  
 
 ### Key Items: Sprint 2 - Day 4 Exploratory Testing
+
 
 ####Highlights
 * Re-Test ACH Account Create/Update/Delete Functionality
