@@ -54,6 +54,7 @@ Development/Testing
 **Test Cases (Team Services)**
 * <a href="https://youtu.be/WZ8-lw69MUU" target="_blank">How-To Login to your Test Case</a>
 * <a href="https://youtu.be/D3R4nU2prlY" target="_blank">How-To Start your Test Case</a>
+* <a href="https://youtu.be/qP38kV6RD3E" target="_blank">How-To Setup Exploratory Testing Tool</a>
 
 ## 4. Active Test-Cases
 
