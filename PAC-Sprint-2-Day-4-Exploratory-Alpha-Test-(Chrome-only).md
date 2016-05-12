@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2439&suiteId=2440&_a=tests"> How-To Setup Exploratory Tool Plugin Video Tutorial</a> 
+### <a href="https://youtu.be/qP38kV6RD3E" target="_blank"> How-To Setup Exploratory Tool Plugin Video Tutorial</a> 
 
 >**REQUIRED:**   If this is your first time using this tool, please follow the video tutorial above.
 
