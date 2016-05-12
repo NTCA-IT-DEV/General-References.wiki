@@ -32,6 +32,7 @@
 > **FIXES From Previous Testing**
 >* IE 10 + (Internet Explorer) Issues
 >* Contribution Amount $ is set higher precision of 0.00.
+>* Participant YTD Contribution list hover message is now only showing on users that reached its limit.
 
 > **ACH Account Create/Update/Delete**
 >* ABA Routing number now accepts leading zero's
