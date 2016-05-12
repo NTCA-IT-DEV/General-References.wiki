@@ -4,9 +4,9 @@
 
 > * Login account : itdevtestuser001@outlook.com
 
-### Key Goals: Sprint 2 - Day 4 Exploratory Testing
+### Key Items: Sprint 2 - Day 4 Exploratory Testing
 
-####GOALS
+####Highlights
 * Re-Test ACH Account Create/Update/Delete Functionality
 * Re-Test New/Save Contribution Functionality
 * Re-Test Delete Single Participant / Empty Contribution List Functionality
