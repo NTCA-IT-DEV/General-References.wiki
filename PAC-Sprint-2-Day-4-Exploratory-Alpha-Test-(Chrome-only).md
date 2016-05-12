@@ -2,7 +2,7 @@
 
 >**REQUIRED:**   If this is your first time using this tool, please follow the video tutorial above.
 
-> * Credential : itdevtestuser001@outlook.com
+> * Login account : itdevtestuser001@outlook.com
 
 ### Key Goals: Sprint 2 - Day 4 Exploratory Test
 
