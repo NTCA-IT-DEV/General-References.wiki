@@ -6,15 +6,13 @@
 
 ### Key Goals: Sprint 2 - Day 4 Exploratory Testing
 
-####DAY-1
+####GOALS
 * Re-Test ACH Account Create/Update/Delete Functionality
 * Re-Test New/Save Contribution Functionality
 * Re-Test Delete Single Participant / Empty Contribution List Functionality
 * Re-Test Summary/Receipt Page Functionality
 * Re-Test Email Notification Functionality
 * Re-Test User Access Key Encryption Functionality
-
-####DAY-2
 * Test New Contribution Validation: Annual Limit
 * Test New Contribution Validation: Participant YTD Contribution Status
 * Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
