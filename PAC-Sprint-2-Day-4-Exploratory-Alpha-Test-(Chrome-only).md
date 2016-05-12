@@ -1,6 +1,6 @@
 ### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2439&suiteId=2440&_a=tests"> How-To Setup Exploratory Tool Plugin Video Tutorial</a> 
 
->**IMPORTANT:**   If this is your first time using this tool, please follow the video tutorial above.  The login credentials for this tool is the same  
+>**REQUIRED:**   If this is your first time using this tool, please follow the video tutorial above.  The login credentials for this tool is the same  
 > itdevtestuser001@outlook.com
 
 ### Key Goals: Sprint 2 - Day 4 Exploratory Test
