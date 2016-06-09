@@ -7,7 +7,7 @@
 
 >**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
 
-####DAY-1 (MEMBER ACCESS)
+####DAY-1 (MEMBER ACCESS ACCOUNT)
 * Test ACH Account Create/Update/Delete Functionality
 * Test New/Save Contribution Functionality
 * Test Delete Single Participant / Empty Contribution List Functionality
