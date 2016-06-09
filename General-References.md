@@ -60,7 +60,8 @@ Development/Testing
 
 > Test Cases are accessible using the following account itdevtestuser001@outlook.com.  Please request the password from your SCRUM Master.
 
->**PRE-REQUISITE:** If this is your first time using or running a test case, please watch the How-To Video tutorials above.
+>**PRE-REQUISITE:** 
+1. If this is your first time using or running a test case, please watch the How-To Video tutorials above.
 
 >**CAUTION:** If you are currently logged into visual studio with a different credential, please log out before starting your test cases below.  You are required to use the **Test Case Account** above to access your test.
 
