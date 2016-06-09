@@ -19,7 +19,7 @@
 * Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
 * Test New Contribution Validation: Active Participant does not containe Participants that reached the annual limits
 * Test Cancel Pending Contribution
-* Test Adding/Edit New Participants
+* Test Adding/Editing New Participants
 * Test Deactivating/Reactivating Participants 
 
 
