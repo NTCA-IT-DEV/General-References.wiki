@@ -2,11 +2,12 @@
 
 
 ### Key Goals: 
-* Member Access - Covers Previous Test-Cases from Sprint 1 and 2
+* Member Access Functionality - Covers Previous Test-Cases (Sprint 1 and 2)
+
 
 >**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
 
-####DAY-1
+####DAY-1 (MEMBER ACCESS)
 * Test ACH Account Create/Update/Delete Functionality
 * Test New/Save Contribution Functionality
 * Test Delete Single Participant / Empty Contribution List Functionality
