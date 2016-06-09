@@ -2,7 +2,7 @@
 
 
 ### Key Goals: 
-* Covers Previous Test-Cases from Sprint 1 and 2
+* Member Access - Covers Previous Test-Cases from Sprint 1 and 2
 
 >**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
 
