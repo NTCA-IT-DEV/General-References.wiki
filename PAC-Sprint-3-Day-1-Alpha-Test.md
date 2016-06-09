@@ -10,7 +10,7 @@
 ####DAY-1 (MEMBER ACCESS ACCOUNT)
 * Test ACH Account Create/Update/Delete Functionality
 * Test New/Save Contribution Functionality
-* Test Delete Single Participant / Empty Contribution List Functionality
+* Test Remove Single Participant / Empty Contribution List Functionality
 * Test Summary/Receipt Page Functionality
 * Test Email Notification Functionality
 * Test User Access Key Encryption Functionality
@@ -19,6 +19,9 @@
 * Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
 * Test New Contribution Validation: Active Participant does not containe Participants that reached the annual limits
 * Test Cancel Pending Contribution
+* Test Adding/Edit New Participants
+* Test Deactivating/Reactivating Participants 
+
 
 
 
