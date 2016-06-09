@@ -5,7 +5,7 @@
 * Member Access Functionality - Covers Previous Test-Cases (Sprint 1 and 2)
 
 
->**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
+>**IMPORTANT:**   Member company contribution records from previous test case has been deleted.  Your company should start with empty contributions.
 
 ####DAY-1 (MEMBER ACCESS ACCOUNT)
 * Test ACH Account Create/Update/Delete Functionality
