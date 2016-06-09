@@ -31,7 +31,7 @@
 
 **Updates, Fixes, Features**
 
->**SPECIFIC BROWSER:** IE-10+ (Internet Explorer 10 or newer) Only
+>**SPECIFIC BROWSER:** IE10+, Chrome, Firefox
 
 
 
@@ -55,8 +55,13 @@
 >* Allows previous CANCELED contribution list
 >* Message posted in previous contribution list for number of participants that potentially exceeds funding limits
 >* User Access Page Encryption
+>* Page alerts message for contribution with the same dates and amount
+>* Field focus after adding a participant contribution
+>* Active Participant List reloads after each page update
+
 
 > **Summary Page**
 >* Allows members to cancel pending contributions.
 >* Contribution Receipt displays Canceled! or Thank You! message
 >* User Access Page Encryption
+>* Allows direct link to Maintain Participant list
