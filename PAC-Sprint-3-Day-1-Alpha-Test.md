@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2517&suiteId=2518&_a=tests" target="_blank"> Goto Sprint 3 - Day 1 Test Case</a> 
+### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2517&suiteId=2518&_a=tests" target="_blank"> Goto Sprint 3 - Day 1 Test Case  <-- CLICK HERE</a> 
 
 
 ### Key Goals: 
