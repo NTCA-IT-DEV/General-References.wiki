@@ -63,7 +63,7 @@ Development/Testing
 >**PRE-REQUISITE:** 
 
 >1. You must be a registered user in eSolutions (Test Environment), please check your email and accept the invite.
->2. If this is your first time using or running a test case, please watch the How-To Video tutorials above.
+>2. If this is your first time please watch the How-To Video tutorials above.
 
 >**CAUTION:** If you are currently logged into visual studio with a different credential, please log out before starting your test cases below.  You are required to use the **Test Case Account** above to access your test.
 
