@@ -5,6 +5,8 @@
 * **Use IE Browser 10 or newer for this test**
 * **Covers Day-1 and Day-2 Test Cases**
 
+>**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
+
 ####DAY-1
 * Test ACH Account Create/Update/Delete Functionality
 * Test New/Save Contribution Functionality
@@ -28,7 +30,7 @@
 
 >**SPECIFIC BROWSER:** IE-10+ (Internet Explorer 10 or newer) Only
 
->**IMPORTANT:**   Member company contribution records from previous test has been deleted.  Your company should start with empty contributions.
+
 
 > **FIXES From Previous Testing**
 >* IE 10 + (Internet Explorer) Issues
