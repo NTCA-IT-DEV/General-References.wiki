@@ -62,7 +62,8 @@ Development/Testing
 
 >**PRE-REQUISITE:** 
 
-1. If this is your first time using or running a test case, please watch the How-To Video tutorials above.
+>1. You must be a registered user in eSolutions (Test Environment), please check your email and accept the invite.
+>2. If this is your first time using or running a test case, please watch the How-To Video tutorials above.
 
 >**CAUTION:** If you are currently logged into visual studio with a different credential, please log out before starting your test cases below.  You are required to use the **Test Case Account** above to access your test.
 
@@ -76,7 +77,7 @@ Development/Testing
 
 > **Alpha Testing**
 
-> You must be a registered user in eSolutions (Test Environment) for the following testing.
+
 > * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">Sprint-1 Day-1 Alpha Test</a> (Available 04-07-2016) **DONE**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC---Sprint-1-Day-2-Alpha-Test" target="_blank">Sprint-1 Day-2 Alpha Test</a> (Available 04-08-2016) **DONE**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC---Sprint-2-Day-1-Alpha-Test" target="_blank">Sprint-2 Day-1 Alpha Test</a> (Available 05-09-2016) **DONE**
