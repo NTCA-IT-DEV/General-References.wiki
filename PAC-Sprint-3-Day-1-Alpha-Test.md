@@ -61,7 +61,7 @@
 
 
 > **Confirmation Receipt Page(s)**
->* (Test Update - Heading) Contribution from:
+>* (Text Update - Heading) Contribution from:
 
 
 > **Maintain Participant List Page**
