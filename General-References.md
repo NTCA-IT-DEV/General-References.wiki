@@ -45,13 +45,13 @@ Development/Testing
 >Video quality is based on your bandwidth speed and it will automatically adjust.  If you are experiencing poor quality please allow time to buffer for the quality to improve.
 
 
-**eSolutions Hub**
+**eSolutions Hub** - Videos does not contain sound. 
 * <a href="https://youtu.be/Q-2nAElz9jU" target="_blank">How-To Register in eSolutions (External)</a>
 * <a href="https://youtu.be/XODcp5GzmaY" target="_blank">How-To Recover your Account (External)</a>
 * <a href="https://youtu.be/RUrT9mVtkYQ" target="_blank">How-To Register in eSolutions (Test Environment) - Chrome</a>
 * <a href="https://youtu.be/zv1o3pMme6M" target="_blank">How-To Register in eSolutions (Test Environment) - IE10 (Internet Explorer 10)</a>
 
-**Test Cases (Team Services)**
+**Test Cases (Team Services)** - Videos does not contain sound.
 * <a href="https://youtu.be/WZ8-lw69MUU" target="_blank">How-To Login to your Test Case</a>
 * <a href="https://youtu.be/D3R4nU2prlY" target="_blank">How-To Start your Test Case</a>
 * <a href="https://youtu.be/qP38kV6RD3E" target="_blank">How-To Setup Exploratory Testing Tool</a>
