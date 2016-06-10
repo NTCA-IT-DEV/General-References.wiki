@@ -43,6 +43,8 @@
 >* ABA Routing number now accepts leading zero's
 >* ABA Routing number is now masked to 9 digits
 >* User Access Page Encryption
+>* Validation message update now contains (Char. Limits are between min#-max#)
+>* New Account defaults to Checking as the Account Type
 
 > **New Contribution**
 >* Add Participant Date field validations (Begin/End Dates)
@@ -62,7 +64,6 @@
 
 > **Confirmation Receipt Page(s)**
 >* (Text Update - Heading) Contribution from:
-
 
 > **Maintain Participant List Page**
 >* Icon message update next to a new participant with temporary ID
