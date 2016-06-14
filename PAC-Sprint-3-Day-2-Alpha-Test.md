@@ -8,7 +8,8 @@
 * Vocus File download
 
 
->**IMPORTANT:**   
+>**IMPORTANT REQUIREMENTS:**   
+>* Complete Sprint 3 Day 1 Testing prior to starting this test.
 >* 2 Access rights required.  Admin Access and Member Access user logins.
 >* 2 Different Browsers required.  (Chrome, Firefox, or IE-10+)
 >* Submitted contributions will automatically close every 2 hours - starting @ 9AM on 06/13/2016.  
