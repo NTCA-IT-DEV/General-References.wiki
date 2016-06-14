@@ -12,6 +12,7 @@
 >* Complete Sprint 3 Day 1 Testing prior to starting this test.
 >* 2 Access rights required.  Admin Access and Member Access user logins.
 >* 2 Different Browsers required.  (Chrome, Firefox, or IE-10+)
+>* Your NTCA email login account will be converted to eSolutions Hub Admin / Master User (if this account has not been converted, please complete Day 1 Testing)
 >* Submitted contributions will automatically close every 2 hours - starting @ 9AM on 06/13/2016.  
 
 ####DAY-2 (ADMIN ACCESS ACCOUNT)
