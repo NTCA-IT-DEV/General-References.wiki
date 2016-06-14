@@ -13,20 +13,14 @@
 >* 2 Different Browsers required.  (Chrome, Firefox, or IE-10+)
 >* Submitted contributions will automatically close every 2 hours - starting @ 9AM on 06/13/2016.  
 
-####DAY-2 (MEMBER ACCESS ACCOUNT)
-* Test ACH Account Create/Update/Delete Functionality
-* Test New/Save Contribution Functionality
-* Test Remove Single Participant / Empty Contribution List Functionality
-* Test Summary/Receipt Page Functionality
-* Test Email Notification Functionality
-* Test User Access Key Encryption Functionality
-* Test New Contribution Validation: Annual Limit
-* Test New Contribution Validation: Participant YTD Contribution Status
-* Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
-* Test New Contribution Validation: Active Participant does not containe Participants that reached the annual limits
-* Test Cancel Pending Contribution
-* Test Adding/Editing New Participants
-* Test Deactivating/Reactivating Participants 
+####DAY-2 (ADMIN ACCESS ACCOUNT)
+* Test Email Notifications : Funding Limits
+* Test Email Notifications : New Contributions
+* Test Email Notifications : Cancelled Contributions
+* Test Email Notifications : New Participant(s)
+* Test New Participant Add/Update 
+* Test Access to Internal Portal
+* Test Vocus File download
 
 
 
