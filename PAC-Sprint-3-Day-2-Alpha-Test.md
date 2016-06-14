@@ -1,15 +1,19 @@
-### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2607&suiteId=2608&_a=tests" target="_blank"> Goto Sprint 3 - Day 1 Test Case  <-- CLICK HERE</a> 
+### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2607&suiteId=2608&_a=tests" target="_blank"> Goto Sprint 3 - Day 2 Test Case  <-- CLICK HERE</a> 
 
 
 ### Key Goals: 
-* Member Access Functionality - Covers Previous Test-Cases (Sprint 1 and 2)
+* Admin Access
+* Email Notifications
+* Manage New Participants
+* Vocus File download
 
 
 >**IMPORTANT:**   
->* Member company contribution records from previous test case has been deleted.  Your company should start with empty contributions.
+>* 2 Access rights required.  Admin Access and Member Access user logins.
+>* 2 Different Browsers required.  (Chrome, Firefox, or IE-10+)
 >* Submitted contributions will automatically close every 2 hours - starting @ 9AM on 06/13/2016.  
 
-####DAY-1 (MEMBER ACCESS ACCOUNT)
+####DAY-2 (MEMBER ACCESS ACCOUNT)
 * Test ACH Account Create/Update/Delete Functionality
 * Test New/Save Contribution Functionality
 * Test Remove Single Participant / Empty Contribution List Functionality
