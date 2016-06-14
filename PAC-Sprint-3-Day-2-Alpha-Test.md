@@ -20,7 +20,7 @@
 * Test Email Notifications : New Contributions
 * Test Email Notifications : Cancelled Contributions
 * Test Email Notifications : New Participant(s)
-* Test New Participant Add/Update 
+* Test Manager New Participant Edit/Update 
 * Test Access to Internal Portal
 * Test Vocus File download
 
