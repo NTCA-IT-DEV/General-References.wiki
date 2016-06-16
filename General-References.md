@@ -86,5 +86,5 @@ Development/Testing
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-2-Day-4-Exploratory-Alpha-Test-(Chrome-only)" target="_blank">Sprint-2 Day-4 Exploratory Alpha Test</a> (Available 05-12-2016) **DONE**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-3-Day-1-Alpha-Test" target="_blank">Sprint-3 Day-1 Alpha Test</a> (Available 06-10-2016)
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-3-Day-2-Alpha-Test" target="_blank">Sprint-3 Day-2 Alpha Test</a> (Available 06-14-2016)
-> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-3-Day-3-Alpha-Test" target="_blank">Sprint-3 Day-2 Alpha Test</a> (Available 06-16-2016)
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-3-Day-3-Alpha-Test" target="_blank">Sprint-3 Day-3 Alpha Test</a> (Available 06-16-2016)
 
