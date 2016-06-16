@@ -13,7 +13,7 @@
 >* 2 Different Browsers required.  (Chrome, Firefox, or IE-10+)
 >* Your NTCA email login account will be converted to eSolutions Hub Admin / Master User (if this account has not been converted, please complete Day 1 Testing)
 >* Pending contributions are processed every 30 minutes.  On top of the hour and 30 minutes after the hour.
->* **Please carefully follow the test cases, it will require your to pay attention to the time from start to finish** 
+>* **Due to recurring File/ACH transfers the test cases are time sensitive from start to finish** 
 
 
 ####DAY-3 (ADMIN ACCESS ACCOUNT)
