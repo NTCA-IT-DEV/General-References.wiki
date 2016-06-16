@@ -1,32 +1,24 @@
-### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2607&suiteId=2608&_a=tests" target="_blank"> Goto Sprint 3 - Day 2 Test Case  <-- CLICK HERE</a> 
+### <a href="https://ntcasystems.visualstudio.com/BroadbandPAC/_testManagement?planId=2607&suiteId=2608&_a=tests" target="_blank"> Goto Sprint 3 - Day 3 Test Case  <-- CLICK HERE</a> 
 
 
 ### Key Goals: 
-* Admin Access
-* Email Notifications
-* Manage New Participants
-* Vocus File download
+* Submit Credit/Return Contributions
+* Cancel Pending Credit/Return(s)
+* Review ACH Transfer Log(s)
 
 
 >**IMPORTANT REQUIREMENTS:**   
->* Complete Sprint 3 Day 1 Testing prior to starting this test.
+>* Complete Sprint 3 Day 1 & 2 Testing prior to starting this test.
 >* 2 Access rights required.  Admin Access and Member Access user logins.
 >* 2 Different Browsers required.  (Chrome, Firefox, or IE-10+)
 >* Your NTCA email login account will be converted to eSolutions Hub Admin / Master User (if this account has not been converted, please complete Day 1 Testing)
->* Submitted contributions will automatically close every 2 hours - starting @ 9AM on 06/13/2016.  
-
-####DAY-2 (ADMIN ACCESS ACCOUNT)
-* Test Email Notifications : Funding Limits
-* Test Email Notifications : New Contributions
-* Test Email Notifications : Cancelled Contributions
-* Test Email Notifications : New Participant(s)
-* Test Manager New Participant Edit/Update 
-* Test Access to Internal Portal
-* Test Vocus File download
+>* Pending contributions are processed every 30 minutes.  On top of the hour and 30 minutes after the hour.
 
 
-
-
+####DAY-3 (ADMIN ACCESS ACCOUNT)
+* Test Contribution Return
+* Review ACH Transfer Logs
+* Cancel Pending Contribution Return
 
 
 ***
