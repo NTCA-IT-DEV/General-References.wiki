@@ -17,9 +17,9 @@
 
 
 ####DAY-3 (ADMIN ACCESS ACCOUNT)
-* Test Contribution Return
+* Test Contribution Return(s)/Credit
 * Review ACH Transfer Logs
-* Cancel Pending Contribution Return
+* Cancel Pending Contribution Return/Credit
 
 
 ***
