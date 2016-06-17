@@ -8,21 +8,7 @@
 
 >* Application Test Site : <a href="https://NCDEV/" target="_blank">NCDEV</a>
 
-### Key Items: Sprint 2 - Day 4 Exploratory Testing
 
-
-####Highlights
-* Re-Test ACH Account Create/Update/Delete Functionality
-* Re-Test New/Save Contribution Functionality
-* Re-Test Delete Single Participant / Empty Contribution List Functionality
-* Re-Test Summary/Receipt Page Functionality
-* Re-Test Email Notification Functionality
-* Re-Test User Access Key Encryption Functionality
-* Test New Contribution Validation: Annual Limit
-* Test New Contribution Validation: Participant YTD Contribution Status
-* Test New Contribution Validation: Previous Contribution List notes number of participants to exceed annual limits
-* Test New Contribution Validation: Active Participant does not containe Participants that reached the annual limits
-* Test Cancel Pending Contribution
 
 
 ***
