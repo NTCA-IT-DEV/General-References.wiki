@@ -9,7 +9,12 @@
 >* Application Test Site : <a href="https://NCDEV/" target="_blank">NCDEV</a>
 
 
-
+### STEPS
+1. Watch Video Tutorial (check link above)
+2. Install Plugin Tool for Chrome
+3. Login to https://NCDEV 
+4. Explore and Document!
+5. Don't forget to click submit bugs or task when using the tool before closing the browser.
 
 ***
 
