@@ -21,7 +21,7 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 
 The following list of users that are participating
 
-|User | Member Company|
+|User | |
 |-----|---------------|
 |Michelle Ly ||
 |Sydney Sheppard ||
