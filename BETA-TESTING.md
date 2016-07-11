@@ -19,6 +19,7 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 
 ***
 **BETA Testers**
+
 The following list of users that are participating
 
 |User | Member Company|
