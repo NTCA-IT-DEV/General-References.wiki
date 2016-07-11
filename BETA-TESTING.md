@@ -1,6 +1,6 @@
 Welcome to the 2nd Phase of testing.  In this phase of development, the application is subjected to real world testing by specific audience..  
 
-> **NTCA Rural Broadband PAC Application
+> **NTCA Rural Broadband PAC Application**
 
 **KEY OBJECTIVE(S)**
 
@@ -35,4 +35,3 @@ The following list of users that are participating
 |Tom Wacker||
 |Tammie Logan||
 |Dilyana Markova||
-
