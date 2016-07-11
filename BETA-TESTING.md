@@ -3,7 +3,6 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 
 > **NTCA Rural Broadband PAC Application**
 
----
 **KEY OBJECTIVE(S)**
 
 * Performances
