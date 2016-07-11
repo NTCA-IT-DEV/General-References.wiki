@@ -61,6 +61,8 @@ If you discover any issues, they need to be recorded so they can be fixed.  The 
 > **IMPORTANT!**
 >
 > Repeat this process and submit as many contribution with the 30 minute period.
+> Check your email for Contribution Receipts in 3 minute interval.
+
 
 **OPTIONAL TESTING**
 
