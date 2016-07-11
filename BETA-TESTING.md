@@ -5,10 +5,14 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 
 
 ### Table of Contents
-1. [Team Services (TFS)](#key-objectives)
-2. [Active Applications](#2-active-applications)
-3. [How-To Video Tutorials](#3-how-to-video-tutorials)
-4. [Active Test-Cases](#4-active-test-cases)
+1. [Key Objective(s)](#key-objectives)
+2. [eSolutions Hub Requirements](#esolutions-hub-requirements)
+3. [Browser Requirements](#browser-requirements)
+4. [BETA Testers](#beta-testers)
+5. [Reporting Issues?](#what-happens-if-you-discover-issues)
+6. [Testing Steps](#testing-steps)
+7. [Optional Testing](#optional-testing)
+8. [Test Site](#test-site)
 
 
 
@@ -47,7 +51,7 @@ The following list of users that are participating
 |Tammie Logan||
 |Dilyana Markova||
 
-### **What happens if you discovery issues?**
+### **What happens if you discover issues**
 
 If you discover any issues, they need to be recorded so they can be fixed.  The more detail, the better.
 * Email me (wcamanse@ntca.org)
