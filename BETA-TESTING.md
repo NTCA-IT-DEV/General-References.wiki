@@ -49,10 +49,10 @@ If you discover any issues, they need to be recorded so they can be fixed.  The 
 ***
 ### **Testing Steps**
 
-1. If your are not a registered user in eSolutions Hub, please check your email and accept invite.
+1. Register. If your not already registered in eSolutions Hub, please check your email and accept invite.
 2. Login 
 3. Navigate to the application "NTCA BroadbandPAC"
-4. Create "NEW ACCOUNT" in Bank Account(s) - Please use fake bank info.
+4. If Bank Account does not exist, please create "NEW ACCOUNT" in Bank Account(s) - Please use fake bank info.
 5. Navigate to "NEW CONTRIBUTION" from Summary page.
 6. Add Participants to the Contribution List with any amount
 7. Press "SUBMIT"
@@ -73,3 +73,7 @@ Take the opportunity to freely navigate around the application and check for fun
 3. Cancel Pending Contribution
 4. Review previous Contribution(s)
 
+***
+### **Test Site**
+
+> ** https://NCTEST **
