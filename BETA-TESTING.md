@@ -3,21 +3,21 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 
 #i. **NTCA Rural Broadband PAC Application**
 
-**Key Objective(s)**
+### **Key Objective(s)**
 
 * Performances
 * Browser compatibility
 
-**eSolutions Hub Requirements:**
+### **eSolutions Hub Requirements:**
 * Must be a registered eSolutions Hub user in https://nctest (site) - check your email for the invite
 * If this is your first time please watch the How-To Video tutorials above.  Check ->  [Reference Page](https://github.com/NTCA-IT-DEV/General-References/wiki/General-References)
 
-**Browser Requirements:**
+### **Browser Requirements:**
 * IE10+, Firefox, Chrome
 
 
 ***
-**BETA Testers**
+### **BETA Testers**
 
 The following list of users that are participating
 
@@ -38,7 +38,7 @@ The following list of users that are participating
 |Tammie Logan||
 |Dilyana Markova||
 
-**What happens if you discovery issues?**
+### **What happens if you discovery issues?**
 
 If you discover any issues, they need to be recorded so they can be fixed.  The more detail, the better.
 * Email me (wcamanse@ntca.org)
@@ -47,3 +47,27 @@ If you discover any issues, they need to be recorded so they can be fixed.  The 
 * Provide the browser used
 
 ***
+### **Testing Steps**
+
+1. If your are not a registered user in eSolutions Hub, please check your email and accept invite.
+2. Login 
+3. Navigate to the application "NTCA BroadbandPAC"
+4. Create "NEW ACCOUNT" in Bank Account(s) - Please use fake bank info.
+5. Navigate to "NEW CONTRIBUTION" from Summary page.
+6. Add Participants to the Contribution List with any amount
+7. Press "SUBMIT"
+8. Press "Submit Contribution"
+
+> **IMPORTANT!**
+>
+> Repeat this process and submit as many contribution with the 30 minute period.
+
+**OPTIONAL TESTING**
+
+Take the opportunity to freely navigate around the application and check for functionality issues:
+
+1. Maintain Participant List (add/edit)
+2. Bank Account(s) (add/edit)
+3. Cancel Pending Contribution
+4. Review previous Contribution(s)
+
