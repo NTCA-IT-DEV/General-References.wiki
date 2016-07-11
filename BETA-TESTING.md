@@ -12,7 +12,8 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 **Browser Requirements:**
 * IE10+, Firefox, Chrome
 
-**BETA USERS**
+**BETA Testers**
+The following list of users that are participating
 
 |User | Member Company|
 |-----|---------------|
