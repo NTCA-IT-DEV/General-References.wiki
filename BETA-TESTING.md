@@ -34,22 +34,22 @@ Welcome to the 2nd Phase of testing.  In this phase of development, the applicat
 
 The following list of users that are participating
 
->|User | |
+>|User |Office |
 |-----|---------------|
-|Michelle Ly ||
-|Sydney Sheppard ||
-|Jennifer Brendle||
-|Paul Swain||
-|Ben Parmer||
-|Peter Perretti||
-|Windell Camanse||
-|Sandra Blankenship||
-|Laura Sandford||
-|Lisa Olson||
-|David Fields||
-|Tom Wacker||
-|Tammie Logan||
-|Dilyana Markova||
+|Michelle Ly |Arlington|
+|Sydney Sheppard |Arlington|
+|Jennifer Brendle|Asheville|
+|Paul Swain|Asheville|
+|Ben Parmer|Asheville|
+|Peter Perretti|Asheville|
+|Windell Camanse|Asheville|
+|Sandra Blankenship|Asheville|
+|Laura Sandford|Asheville|
+|Lisa Olson|Asheville|
+|David Fields|Asheville|
+|Tom Wacker|Arlington|
+|Tammie Logan|Arlington|
+|Dilyana Markova|Arlington|
 
 ### **What happens if you discover issues**
 
