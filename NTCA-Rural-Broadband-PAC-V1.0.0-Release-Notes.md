@@ -12,6 +12,7 @@ The Broadband PAC application allows NTCA Member companies to deduct recurring B
 
 ### Details
 >*Release Date: July 20, 2017 1:00 PM UTC
+
 >*Version: R1 - 1.0.00
 
 ### Features
