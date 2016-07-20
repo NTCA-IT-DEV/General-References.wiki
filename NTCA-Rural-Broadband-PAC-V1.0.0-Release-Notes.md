@@ -19,7 +19,7 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 ### Features
 
 1. **Security**
-> * Single Login 
+> * Single Login using eSolutions Hub
 > * Uses Two-Factor Authentication
 > * Uses .NET Identity for Authentication and identity management
 > * Uses SHA-256 Bit Encryption 
