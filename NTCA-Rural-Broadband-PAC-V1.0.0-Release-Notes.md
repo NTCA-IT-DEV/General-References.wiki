@@ -18,14 +18,17 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 
 ### Features
 
-1. Secure Access 
+1. Security
+> * Single Login 
 > * Uses Two-Factor Authentication
 > * Uses .NET Identity for Authentication and identity management
-> * Uses SHA-256 Bit Encryption
+> * Uses SHA-256 Bit Encryption 
 > * Time-Based Token Settings per user per page
 > * Built in SQL-Injection Counter Measures
 > * Built in Anti-Forgery & Anti-XSS Protection
 
 
 
-2. 
+2. NTCA Member Company Access - Landing Page
+> * Summary page - shows Lifetime, Year to date contributions, and transaction history
+> * Summary page - manage bank accounts 
