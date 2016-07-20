@@ -9,7 +9,7 @@
 
 
 ### Introduction 
-The Broadband PAC application allows NTCA Member Companies to easily setup recurring Broadband PAC contributions online via automated ACH process.
+The Broadband PAC application allows NTCA Member Companies to easily setup recurring contributions using the automated ACH process online
 
 ### Details
 >* Release Date: **July 20, 2017 1:00 PM UTC**
