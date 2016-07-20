@@ -33,4 +33,4 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 > * Summary page - shows Lifetime, Year to date contributions, and transaction history.
 > * Manage Banks Accounts - add/delete/update bank information (bank info are encrypted at rest using SHA-256 Bit Encryption).
 > * Manage Participants - add/edit/activate/deactivate participants. 
-> * New Contribution - 
+> * New Contribution - manage new contribution list of participants or load previous contribution list of participants
