@@ -15,7 +15,7 @@ The Broadband PAC application provides NTCA Member Companies to easily setup rec
 
 ### DETAILS
 >* Release Date: **July 20, 2017 1:00 PM UTC**
->* Version: **R1 - 1.0.00**
+>* Version: **R1 - 1.0.0**
 
 
 
