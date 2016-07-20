@@ -4,22 +4,22 @@
 * 2. [Details](#details)
 * 3. [Features](#features)
 * 4. [Known Issues](#known-issues)
-* 5. [Issues Resolved in Released](#issues-resolved-in-released)
+* 5. [Issues Resolved in this Release](#issues-resolved-in-release)
 
 
 
 
 
-### Introduction 
+### INTRODUCTION
 The Broadband PAC application allows NTCA Member Companies to easily setup recurring contributions using the automated ACH process online
 
-### Details
+### DETAILS
 >* Release Date: **July 20, 2017 1:00 PM UTC**
 >* Version: **R1 - 1.0.00**
 
 
 
-### Features
+### FEATURES
 
 1. **Security**
 > * Single Login using eSolutions Hub
@@ -54,11 +54,11 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 > * Bank Of America ACH Logs
 
 
-### Known Issues
+### KNOWN ISSUES
 
 No known issues reported at this time. (Initial Release)
 
 
-### Issues Resolved in Released
+### ISSUES RESOLVE IN THIS RELEASE
 
 No issues resolved in this release (Initial Release)
