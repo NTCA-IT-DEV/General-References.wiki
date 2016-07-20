@@ -1,10 +1,10 @@
 ## Release 1 - Ver 1.0.0
 
-1. [Introduction](#introduction)
-2. [Details](#details)
-3. [Features](#features)
-4. [Known Issues](#known-issues)
-5. [Issues Resolved in Released](#issues-resolved-in-released)
+* 1. [Introduction](#introduction)
+* 2. [Details](#details)
+* 3. [Features](#features)
+* 4. [Known Issues](#known-issues)
+* 5. [Issues Resolved in Released](#issues-resolved-in-released)
 
 
 
