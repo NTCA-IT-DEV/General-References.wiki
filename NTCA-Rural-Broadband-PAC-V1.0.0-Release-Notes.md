@@ -40,7 +40,7 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 
 
 3. **NTCA Access - Landing Page**
-> * NTCA Landing Page - shows year to date contributions, monthly cycle chart, pending transaction, total contributions received, total participants, total participating members, top 5 participating participants and members.
+> * NTCA Landing Page - shows year to date contributions, monthly cycle chart, pending transactions, total contributions received, total participants, total participating members, top 5 participating participants and members.
 > * Archives - load previous transaction history per member company.
 > * Manage Participants - add, edit name, edit participant Id, activate or deactivate participants.
 > * Settings (Funding Limits) - set limits and notification for each submitted contribution base on excess funding.
