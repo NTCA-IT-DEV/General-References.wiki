@@ -1,1 +1,1 @@
-## ### Release 1 - Ver 1.0.0
+## Release 1 - Ver 1.0.0
