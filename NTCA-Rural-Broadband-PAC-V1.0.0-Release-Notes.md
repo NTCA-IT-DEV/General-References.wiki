@@ -54,3 +54,11 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 > * Bank Of America ACH Logs
 
 
+### Known Issues
+
+No known issues reported at this time. (Initial Release)
+
+
+### Issues Resolved in Released
+
+No issues resolved in this release (Initial Release)
