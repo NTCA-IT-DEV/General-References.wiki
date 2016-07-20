@@ -1,8 +1,9 @@
 ## Release 1 - Ver 1.0.0
 
 1. [Introduction](#introduction)
-3. [Details](#details)
-2. [Key Features]
+2. [Details](#details)
+3. [Features](#features)
+
 
 
 
