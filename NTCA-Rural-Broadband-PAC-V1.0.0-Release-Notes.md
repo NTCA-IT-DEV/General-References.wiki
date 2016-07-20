@@ -46,7 +46,7 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 > * Settings (Email Notifications) - add, edit, delete distribution list for email notifications
 
 4. **Broadband PAC Admin Tool**
-> * eSolutions Hub - Internal Portal (Internal application only accessible inside NTCA network)
+> * eSolutions Hub - Internal Portal (internal application and only accessible inside NTCA network)
 > * Vocus File Transfer - list of downloadable contribution *.csv data for the VOCUS application
 > * Bank Of America ACH Logs
 
