@@ -1,4 +1,4 @@
-## Release 1 - Ver 1.0.0
+## RELEASE 1 - VER 1.0.0
 
 * 1. [Introduction](#introduction)
 * 2. [Details](#details)
