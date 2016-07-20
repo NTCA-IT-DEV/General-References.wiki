@@ -25,6 +25,7 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 > * Uses SHA-256 Bit Encryption 
 > * Time-Based Token Settings per user per page
 > * Built in SQL-Injection Counter Measures
+> * Built int Commend Injeciton Counter Measures
 > * Built in Anti-Forgery & Anti-XSS Protection
 
 
