@@ -3,6 +3,8 @@
 1. [Introduction](#introduction)
 2. [Details](#details)
 3. [Features](#features)
+4. [Known Issues](#known-issues)
+5. [Issues Resolved in Released](#issues-resolved-in-released)
 
 
 
