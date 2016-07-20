@@ -1,10 +1,10 @@
 ## RELEASE-1 VER 1.0.0 - July 20, 2017
 
-* 1. [INTRODUCTION](#introduction)
-* 2. [DETAILS](#details)
-* 3. [FEATURES](#features)
-* 4. [KNOWN ISSUES](#known-issues)
-* 5. [ISSUES RESOLVE IN THIS RELEASE](#issues-resolve-in-this-release)
+* [INTRODUCTION](#introduction)
+* [DETAILS](#details)
+* [FEATURES](#features)
+* [KNOWN ISSUES](#known-issues)
+* [ISSUES RESOLVE IN THIS RELEASE](#issues-resolve-in-this-release)
 
 
 
