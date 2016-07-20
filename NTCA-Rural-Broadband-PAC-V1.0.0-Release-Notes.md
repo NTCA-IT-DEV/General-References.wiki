@@ -4,7 +4,7 @@
 * 2. [DETAILS](#details)
 * 3. [FEATURES](#features)
 * 4. [KNOWN ISSUES](#known-issues)
-* 5. [ISSUES RESOLVE IN THIS RELEASE](#issues-resolve-in-release)
+* 5. [ISSUES RESOLVE IN THIS RELEASE](#issues-resolve-in-this-release)
 
 
 
