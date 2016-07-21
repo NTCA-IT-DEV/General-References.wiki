@@ -27,7 +27,7 @@
 > * **[Project Information](https://ntcasystems.visualstudio.com/BroadbandPAC/_welcome?name=BroadbandPAC&repositoryType=0&path=%24%2FBroadbandPAC%2FREADME.md&_a=view)**
 
 
-1. [Release Notes: R1-Ver 1.0.0 - Jul. 20, 2016]()
+1. [Release Notes: R1-Ver 1.0.0 - Jul. 20, 2016](https://github.com/NTCA-IT-DEV/General-References/wiki/NTCA-Rural-Broadband-PAC-V1.0.0-Release-Notes)
 
 
 ### rPAY
