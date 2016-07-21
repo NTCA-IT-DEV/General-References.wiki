@@ -24,6 +24,7 @@
 2. [Release Notes: R1-Ver 1.0.1 - Jul. 20, 2016]()
 
 ### Broadband PAC
+> * [Project Info](https://ntcasystems.visualstudio.com/BroadbandPAC/_welcome?name=BroadbandPAC&repositoryType=0&path=%24%2FBroadbandPAC%2FREADME.md&_a=view)
 1. [Release Notes: R1-Ver 1.0.0 - Jul. 20, 2016]()
 
 
