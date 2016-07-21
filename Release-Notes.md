@@ -16,11 +16,11 @@
 ***
 
 ## eSolutions Hub
-1. [Release Notes: R1-Ver 1.0.0]()
-2. [Release Notes: R1-Ver 1.0.1]()
+1. [Release Notes: R1-Ver 1.0.0 - Sep. 17, 2015]()
+2. [Release Notes: R1-Ver 1.0.1 - Jul. 20, 2016]()
 
 ## Broadband PAC
-1. [Release Notes: R1-Ver 1.0.0]()
+1. [Release Notes: R1-Ver 1.0.0 - Jul. 20, 2016]()
 
 
 ## rPAY
@@ -31,3 +31,7 @@
 5. [Release Notes: R1-Ver 1.13.0 - Jun. 29, 2015]()
 6. [Release Notes: R2-Ver 2.0.0 - Jan. 25, 2016]()
 7. [Release Notes: R2-Ver 2.0.1 - Feb. 2, 2016]()
+
+
+## eSolutions Hub - Internal Portal
+1. [Release Notes: R1-Ver 1.0.0 - Jul. 20, 2016]()
