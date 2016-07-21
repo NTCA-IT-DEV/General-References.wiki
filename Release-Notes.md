@@ -12,7 +12,7 @@
 * rPAY
 * eSolutions Hub - Internal Portal
 
-**Supporting Services:**
+**Application Support Services:**
 * ACH PAC Batch
 * PAC Email Notifiy
 
