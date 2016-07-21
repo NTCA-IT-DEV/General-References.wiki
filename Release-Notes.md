@@ -12,6 +12,10 @@
 * rPAY
 * eSolutions Hub - Internal Portal
 
+**Batch Service Console Applications:**
+* ACH PAC Batch
+* PAC Email Notifiy
+
 
 ***
 
