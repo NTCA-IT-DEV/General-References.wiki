@@ -8,7 +8,7 @@
 * Broaband PAC
 
 
-**Internal Aplications:**
+**Internal Applications:**
 * rPAY
 * eSolutions Hub - Internal Portal
 
