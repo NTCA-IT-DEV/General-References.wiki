@@ -3,12 +3,12 @@
 ***
 
 
-**Applications External:**
+**External Applications:**
 * eSolutions Hub
 * Broaband PAC
 
 
-**Applications Internal:**
+**Internal Aplications:**
 * rPAY
 * eSolutions Hub - Internal Portal
 
