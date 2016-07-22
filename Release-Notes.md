@@ -12,9 +12,14 @@
 * rPAY
 * eSolutions Hub - Internal Portal
 
-**Application Support Services:**
+**Application Batch Services:**
 * ACH PAC Batch
 * PAC Email Notifiy
+
+**Application Libraries
+* eSolutions Encryption KeyChain
+* eSolutions NACHA Generator
+* PAC Collections
 
 
 ***
