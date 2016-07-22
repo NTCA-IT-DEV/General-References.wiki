@@ -27,14 +27,14 @@ _Project Management Related Links._ _(Not open to public) Your access credential
 Production
 > External 
 >* <a href="https://esolutions.ntca.org/" target="_blank">NTCA eSolutions Hub (External)</a>
-
+>* eSolutions Hub - NTCA Benefit Adoptions
+>* eSolutions Hub - NTCA Rural Broadband PAC
 
 
 > Internal 
 > * <a href="http://NCPROD/" target="_blank">rPAY (Internal Access Only)</a>
 >* eSolutions Hub - Internal Portal
->* eSolutions Hub - NTCA Benefit Adoptions
->* eSolutions Hub - NTCA Rural Broadband PAC
+
 
 Development/Testing
 > Internal
