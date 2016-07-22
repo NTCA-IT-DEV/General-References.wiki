@@ -16,7 +16,7 @@
 * ACH PAC Batch
 * PAC Email Notifiy
 
-**Application Libraries**
+**Application Libraries:**
 * eSolutions Encryption KeyChain
 * eSolutions NACHA Generator
 * PAC Collections
