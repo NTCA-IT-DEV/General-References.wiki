@@ -22,6 +22,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 1. **Security**
 > * Hosted internally and only accessible inside the NTCA network.
+> * Add/Edit/Update Access Rights to users
 
 
 2. **Specialist Access Page**
@@ -51,16 +52,14 @@ rPAY is a web-based application used to record and track the status of illustrat
 > * Real-Time Year-To-Date Request/Payment Production.
 
 5. **Reports**
-> * Specialist Request?Payment Reports - Retrieve Reports via Fiscal Week
-> * 
+> * Specialist Request/Payment Reports - Retrieve Reports via Fiscal Week or Date Range
+> * Request/Payment Activity Tracking - Retrieve Reports via Fiscal Week or Date Range
+> * Request/Payment Inventory - Real Time List 
+> * Invoice Activity Report - Retrieve Reports via Fiscal Week or Date Range
 
 
 
-3. **NTCA Access - Landing Page**
-> * NTCA Landing Page - shows year to date contributions, monthly cycle chart, pending transactions, total contributions 
 
-4. **Broadband PAC Admin Tool**
-> * eSolutions Hub - Internal Portal (internal application and only accessible inside NTCA network)
 
 
 
@@ -71,4 +70,4 @@ No known issues reported at this time. (Initial Release)
 
 ### ISSUES RESOLVED IN THIS RELEASE
 
-No issues resolved in this release (Initial Release)
+No issues resolved in this release. (Initial Release)
