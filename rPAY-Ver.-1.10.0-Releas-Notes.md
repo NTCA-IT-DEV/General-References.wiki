@@ -36,7 +36,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 | |Description|
 |-----|---------------|
-|1 |Arlington|
+|1 |Issues with SSN w/ trailing zeros.  Not able to retrieve participant info.|
 
 ### ISSUES RESOLVED IN THIS RELEASE
 
