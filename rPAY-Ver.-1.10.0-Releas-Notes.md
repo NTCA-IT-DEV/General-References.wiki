@@ -36,7 +36,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 | |Description|
 |-----|---------------|
-|Michelle Ly |Arlington|
+|1 |Arlington|
 
 ### ISSUES RESOLVED IN THIS RELEASE
 
