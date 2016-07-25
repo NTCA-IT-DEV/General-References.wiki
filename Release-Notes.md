@@ -23,6 +23,8 @@
 
 
 ***
+> Project Information link requires Team Services or VSO (Visual Studio Online) access.  (Formally known as Team Foundation Server)
+
 
 ### eSolutions Hub
 1. [Release Notes: R1-Ver 1.0.0 - Sep. 17, 2015]()
