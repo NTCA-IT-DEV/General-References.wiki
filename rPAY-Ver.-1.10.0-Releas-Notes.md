@@ -22,7 +22,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 
 
-| |_Description _|
+| | _Description _|
 |-----|-------|
 |1| Request Activity Tracking Report - Consolidated activity type category (work type)|
 |2| Payment Fail and Total Events are now based on Payment QA Pass/Fail records.|
