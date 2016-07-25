@@ -21,36 +21,32 @@ rPAY is a web-based application used to record and track the status of illustrat
 ### FEATURES
 
 1. **Security**
-> * Single Login using eSolutions Hub
-> * Uses Two-Factor Authentication
-> * Uses .NET Identity for Authentication and identity management
-> * Uses SHA-256 Bit Encryption 
-> * Time-Based Token Settings per user per page
-> * Built in SQL-Injection Counter Measures
-> * Built int Command Injection Counter Measures
-> * Built in Anti-Forgery & Anti-XSS Protection
+> * Hosted internally and only accessible inside the NTCA network.
+
+
+2. **Specialist Access Page**
+> * Search participant information via SSN, Alt-Id, or Name (Search engine linked directly from Triune Database)
+> * Each Logs provides Request, Payment, and Invoice History
+> * Retrieve Request Logs via Pending, Completed, or Active Logs.
+> * Retrieve Payment Logs via Pending, Completed, or Active Logs.
+> * Create New Request or Payment Logs.
+> * Create New Invoice per Request Log or Payment Log.
+> * Claim Pending Logs or Release Logs back to Pending Queue.
+> * Update/Edit Request Logs.
+> * Update/Edit Payment Logs.
+> * Request and Payment Log Timeline
 
 
 
-2. **Member Company Access - Landing Page**
-> * Summary page - shows lifetime, year to date contributions, and transaction history.
-> * Manage Banks Accounts - add, delete, or update bank information (bank info are encrypted using SHA-256 Bit Encryption).
-> * Manage Participants - add, edit name, activate or deactivate participants
-> * New Contribution - manage new contribution list or load previous contribution list of participants
-> * Receipt Summary - itemized receipt and easily accessible
+
 
 
 3. **NTCA Access - Landing Page**
-> * NTCA Landing Page - shows year to date contributions, monthly cycle chart, pending transactions, total contributions received, total participants, total participating members, top 5 participating participants and members.
-> * Archives - load previous transaction history per member company.
-> * Manage Participants - add, edit name, edit participant Id, activate or deactivate participants.
-> * Settings (Funding Limits) - set limits and notification for each submitted contribution base on excess funding.
-> * Settings (Email Notifications) - add, edit, delete distribution list for email notifications
+> * NTCA Landing Page - shows year to date contributions, monthly cycle chart, pending transactions, total contributions 
 
 4. **Broadband PAC Admin Tool**
 > * eSolutions Hub - Internal Portal (internal application and only accessible inside NTCA network)
-> * Vocus File Transfer - list of downloadable contribution *.csv data for the VOCUS application
-> * Bank Of America ACH Logs
+
 
 
 ### KNOWN ISSUES
