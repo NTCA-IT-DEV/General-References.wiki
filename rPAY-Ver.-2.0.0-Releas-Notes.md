@@ -13,7 +13,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 ### WHATS INCLUDED IN VERSION 1.13?
 * 10 Feature Updates
-* 20 New Features
+* 21 New Features
 * 7 Fixes from Known-Issues
 
 
@@ -43,7 +43,29 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 ### FEATURES (NEW)
 
-No new features in this release.
+||Description|
+|----|-----|
+|1|Payment Log Details : Added the QA Rating Field in QA History table|
+|2|Payment Log Details PASS/FAIL : Added QA Rating Controls to PASS/FAIL step.|
+|3|Request Activity Tracking Report : Added the new Weekly Activity Report format.|
+|4|Request Log Details (Sr. Specialist Access) : Added the 'Return-To-Specialist' functionality; allows users to return Request Log to Specialist without failing.|
+|5|Payment Log Details (Sr. Specialist Access) : Added the 'Return-To-Specialist' functionality; allows users to return Payment Log to Specialist without failing.|
+|6|Payment Log Details : Added the Special Check Amount field|
+|7| Specialist Payment Report : Added the Actual Pension field|
+|8|Specialist Payment Report : Added the Special Check Amount field|
+|9|Request Inventory Report : Modified the ReqId field to Total Events|
+|10|Specialist Payment Report : Replaced the # Of Failed fields to Participant Last Name field|
+|11|Payment Log Details : Added the New Payment Log validation that requires Payment Type for every new log.|
+|12|Payment Log History : Added the 'CREATE PAYMENT' option to a completed Request Log with existing Payment Log.|
+|13|Participant Search : Added the keyboard 'Enter' function to the search button.|
+|14|Payment/Request Log Details (Automatic Log Creation) : Added the Projected Payment Date 45 or greater from Mail Date that falls on Thursday.|
+|15| Payment Log Details : Added the ability to create a payment invoice.|
+|16|Payment/Request Log Details : Added the ability for Sr. Specialist to QA Invoices in Log Details and Cancel/Restore Invoices|
+|17|Invoice Log History : Added the ability for Sr. Specialist to Cancel Open Invoices (Any Request/Payment Log that passed QA)|
+|18|Invoice Activity Report : Added the ability to Query Reports that are Closed, Open, or Canceled|
+|19| Invoice Activity Report : Added the ability for BE users to Close any Open invoices and save to PDF|
+|20| Payment Log Details : Added De Minimis and Annuity Purchase Payment Types.|
+|21|Payment Log Details (DATA CONVERSION) : Converted and Merge De Minimis and Annuity Purchase data.|
 
 
 ---
