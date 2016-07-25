@@ -40,7 +40,7 @@ No new features in this release.
 
 | |Description of Known Issues|
 |-----|---------------|
-|1 | Request Activity Tracking : fixed Next-Week and Next-2-Weeks Event Query Counts.
+|1 | Request Activity Tracking : Next-Week and Next-2-Weeks Event Query Counts not synchronized.
 |
 
 
