@@ -25,47 +25,12 @@ rPAY is a web-based application used to record and track the status of illustrat
 > * Add/Edit/Update Access Rights to users
 
 
-2. **Specialist Access Page**
-> * Search participant information via SSN, Alt-Id, or Name (Search engine linked directly from Triune Database)
-> * Each Logs provides Request, Payment, and Invoice History
-> * Retrieve Request Logs via Pending, Completed, or Active Logs.
-> * Retrieve Payment Logs via Pending, Completed, or Active Logs.
-> * Create New Request or Payment Logs.
-> * Create New Invoice per Request Log or Payment Log.
-> * Claim Pending Logs or Release Logs back to Pending Queue.
-> * Update/Edit Request Logs.
-> * Update/Edit Payment Logs.
-> * Request and Payment Log Timeline.
-
-3. **Sr. Specialist Access Page**
-> * List of Request/Payment Logs Ready For QA.
-> * Claim Pending Logs or Release Log back to Specialist.
-> * Create New Invoice per Request Log or Payment Log.
-> * Claim Pending Logs or Release Logs back to Pending Queue.
-> * Update/Edit Request Logs.
-> * Update/Edit Payment Logs.
-> * Request and Payment Log Timeline.
-
-4. **Metrics**
-> * Real-Time Request and Payment Inventory Metrics.
-> * Real-Time Week-To-Date Request/Payment Production.
-> * Real-Time Year-To-Date Request/Payment Production.
-
-5. **Reports**
-> * Specialist Request/Payment Reports - Retrieve Reports via Fiscal Week or Date Range
-> * Request/Payment Activity Tracking - Retrieve Reports via Fiscal Week or Date Range
-> * Request/Payment Inventory - Real Time List 
-> * Invoice Activity Report - Retrieve Reports via Fiscal Week or Date Range
-
-
-
-
-
-
 
 ### KNOWN ISSUES
 
-No known issues reported at this time. (Initial Release)
+1. Issues with SSN w/ trailing zeros.  Not able to retrieve participant info.
+2. Synchronization issue with Request Activity and Specialist Reports.
+
 
 
 ### ISSUES RESOLVED IN THIS RELEASE
