@@ -48,5 +48,5 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 | |Description|
 |-----|---------------|
-|1 |Allow save to SSN records with w/ multiple trailing zero's.|
+|1 |Allow to save SSN records with w/ multiple trailing zero's.|
 |2 |Request Activity and Specialist Reports are now in-synch|
