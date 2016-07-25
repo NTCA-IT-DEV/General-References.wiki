@@ -31,7 +31,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 ||New Features|
 |----|-------|
-|1| Changelog is nwo visible for rPAY users.|
+|1| Changelog is now visible for rPAY users.|
 
 
 
