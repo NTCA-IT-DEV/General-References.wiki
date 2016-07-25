@@ -11,7 +11,7 @@
 ### INTRODUCTION
 rPAY is a web-based application used to record and track the status of illustration requests and payment requests associated with the R&S Program. rPAY provides R&S staff the information they need to quickly and efficiently manage production data, and provides tool and information to support groups such as BRU Reps, and MRMs.
 
-### WHATS INCLUDED IN VERSION 1.10?
+### WHATS INCLUDED IN VERSION 1.11?
 * 1 Fix from known issues
 
 
