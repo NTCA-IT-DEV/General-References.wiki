@@ -11,7 +11,7 @@
 ### INTRODUCTION
 rPAY is a web-based application used to record and track the status of illustration requests and payment requests associated with the R&S Program. rPAY provides R&S staff the information they need to quickly and efficiently manage production data, and provides tool and information to support groups such as BRU Reps, and MRMs.
 
-### WHATS INCLUDED IN VERSION 1.13?
+### WHATS INCLUDED IN VERSION 2.00?
 * 10 Feature Updates
 * 21 New Features
 * 7 Fixes from Known-Issues
@@ -75,7 +75,13 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 | |Description of Known Issues|
 |-----|---------------|
-|1 |Invoice preview letter not displaying SSN with multiple leading zero's|
+|1|Timeline logs with older dates are not visible|
+|2|Duplicate Request Log Event Edit records created when pressing the 'Enter' key|
+|3|Multiple Print dialog are showing after pressing 'Cancel'|
+|4|Payment Logs : Final Comp. Received field on new Payment Log record.|
+|5|Payment Inventory Report : fixed AltId field to save correctly on Payment Log creation.|
+|6|Request Log Details : fixed Automatic Payment Log creation base on WorkType Actuals, Sum is less than $1000, and Active Events|
+|7|Participant Details : fixed Member Company, Term/Hired Date, and Pension data for participant with multiple records.|
 
 
 
