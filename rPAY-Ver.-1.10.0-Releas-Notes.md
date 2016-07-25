@@ -2,7 +2,7 @@
 
 * [INTRODUCTION](#introduction)
 * [DETAILS](#details)
-* [FEATURES](#features)
+* [FEATURES](#features-updates)
 * [KNOWN ISSUES](#known-issues)
 * [ISSUES RESOLVED IN THIS RELEASE](#issues-resolved-in-this-release)
 
