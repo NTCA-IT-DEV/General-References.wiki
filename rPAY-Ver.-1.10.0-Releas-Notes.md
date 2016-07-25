@@ -30,9 +30,12 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 | |Description|
 |-----|---------------|
-|1 |Issues with SSN w/ trailing zeros.  Not able to retrieve participant info.|
+|1 |Issues with SSN w/ trailing zeros.  Unable to retrieve or save participant info.|
 |2 |Synchronization issue with Request Activity and Specialist Reports|
 
 ### ISSUES RESOLVED IN THIS RELEASE
 
-No issues resolved in this release. (Initial Release)
+| |Description|
+|-----|---------------|
+|1 |Allow save to SSN records with w/ multiple trailing zero's.|
+|2 |Request Activity and Specialist Reports are now in-synch|
