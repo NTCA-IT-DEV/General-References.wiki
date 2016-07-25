@@ -13,7 +13,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 
 ### DETAILS
->* Release Date: **February 20, 2016 1:00 PM UTC**
+>* Release Date: **February 20, 2015**
 >* Version: **R1 - 1.0.0**
 >* Site : http://NCPROD (Internal Application) 
 
