@@ -45,7 +45,7 @@
 3. [Release Notes: R1-Ver 1.11.0 - Jun. 7, 2015](https://github.com/NTCA-IT-DEV/General-References/wiki/rPAY-Ver.-1.11.0-Releas-Notes)
 4. [Release Notes: R1-Ver 1.12.0 - Jun. 22, 2015](https://github.com/NTCA-IT-DEV/General-References/wiki/rPAY-Ver.-1.12.0-Releas-Notes)
 5. [Release Notes: R1-Ver 1.13.0 - Jun. 29, 2015](https://github.com/NTCA-IT-DEV/General-References/wiki/rPAY-Ver.-1.13.0-Releas-Notes)
-6. [Release Notes: R2-Ver 2.0.0 - Jan. 25, 2016]()
+6. [Release Notes: R2-Ver 2.0.0 - Jan. 25, 2016](https://github.com/NTCA-IT-DEV/General-References/wiki/rPAY-Ver.-2.0.0-Releas-Notes)
 7. [Release Notes: R2-Ver 2.0.1 - Feb. 2, 2016]()
 
 
