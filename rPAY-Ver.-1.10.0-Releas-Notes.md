@@ -22,20 +22,16 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 
 
-| | **Updates**|
+| | Updates|
 |-----|-------|
 |1| Request Activity Tracking Report - Consolidated activity type category (work type)|
 |2| Payment Fail and Total Events are now based on Payment QA Pass/Fail records.|
-|3| Allow BRU users to access note funtionality.
+|3| Allow BRU users to access note funtionality.|
 
 
-
-* 
-* Allow BRU users to access note funtionality.
-
-2. **NEW**
-
-* Changelog is nwo visible for rPAY users.
+||New Features|
+|----|-------|
+|1| Changelog is nwo visible for rPAY users.|
 
 
 
