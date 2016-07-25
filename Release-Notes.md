@@ -40,7 +40,7 @@
 ### rPAY
 > * **[Project Information](https://ntcasystems.visualstudio.com/Retirement%20and%20Savings%20Tracking/_welcome?name=Retirement%20and%20Savings%20Tracking&repositoryType=0&path=%24%2FRetirement%20and%20Savings%20Tracking%2FREADME.md&_a=view)**
 
-1. [Release Notes: R1-Ver 1.0.0 - Feb. 20, 2015]()
+1. [Release Notes: R1-Ver 1.0.0 - Feb. 20, 2015](https://github.com/NTCA-IT-DEV/General-References/wiki/rPAY-Ver.-1.0.0-Releas-Notes)
 2. [Release Notes: R1-Ver 1.10.0 - Jun. 5, 2015]()
 3. [Release Notes: R1-Ver 1.11.0 - Jun. 7, 2015]()
 4. [Release Notes: R1-Ver 1.12.0 - Jun. 22, 2015]()
