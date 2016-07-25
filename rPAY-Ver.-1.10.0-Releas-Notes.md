@@ -20,10 +20,17 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 ### FEATURES
 
-1. **Security**
+1. **UPDATE**
 
-> * Hosted internally and only accessible inside the NTCA network.
-> * Add/Edit/Update Access Rights to users
+* Request Activity Tracking Report - Consolidated activity type category (work type)
+* Payment Fail and Total Events are now based on Payment QA Pass/Fail records.
+* Allow BRU users to access note funtionality.
+
+2. **NEW**
+
+* Changelog is nwo visible for rPAY users.
+
+
 
 
 
