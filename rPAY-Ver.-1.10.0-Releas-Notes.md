@@ -16,7 +16,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 >* Version: **R1 - 1.10.0**
 >* Site : http://NCPROD (Internal Application) 
 
-
+---
 
 ### FEATURES (UPDATES)
 
@@ -35,7 +35,7 @@ rPAY is a web-based application used to record and track the status of illustrat
 |1| Changelog is now visible for rPAY users.|
 
 
-
+---
 
 
 ### KNOWN ISSUES
