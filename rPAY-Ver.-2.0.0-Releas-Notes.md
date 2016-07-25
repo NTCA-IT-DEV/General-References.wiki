@@ -87,8 +87,14 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 ### ISSUES RESOLVED IN THIS RELEASE
 
-| |Description|
+| |Resolved|
 |-----|---------------|
-|1 |Invoice letter displaying SSN with multiple leading zero's|
+|1| Timeline logs : older logs are now visible.|
+|2|Request Log Event Edit : fixed the record duplication when pressing the 'Enter' key.|
+|3| Chrome Print Dialog : fixed the recurring multiple print dialog after 'Print' or 'Cancel' is pressed.|
+|4|Payment Logs : Final Comp. Received field on new Payment Log record.|
+|5|Payment Inventory Report : fixed AltId field to save correctly on Payment Log creation.|
+|6|Request Log Details : fixed Automatic Payment Log creation base on WorkType Actuals, Sum is less than $1000, and Active Events|
+|7|Participant Details : fixed Member Company, Term/Hired Date, and Pension data for participant with multiple records.|
 
 
