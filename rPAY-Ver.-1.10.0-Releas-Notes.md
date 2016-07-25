@@ -28,8 +28,11 @@ rPAY is a web-based application used to record and track the status of illustrat
 
 ### KNOWN ISSUES
 
-1. Issues with SSN w/ trailing zeros.  Not able to retrieve participant info.
-2. Synchronization issue with Request Activity and Specialist Reports.
+
+|#|Description|
+|-|-----------|
+|1| Issues with SSN w/ trailing zeros.  Not able to retrieve participant info.|
+|2| Synchronization issue with Request Activity and Specialist Reports|
 
 
 
