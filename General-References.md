@@ -5,7 +5,7 @@ Links and general documentation references for active and closed projects.
 2. [Active Applications](#2-active-applications)
 3. [How-To Video Tutorials](#3-how-to-video-tutorials)
 4. [Active Test-Cases - ALPHA TESTING](#4-active-test-cases)
-5. Release Notes
+5. [Release Notes](https://github.com/NTCA-IT-DEV/General-References/wiki/Release-Notes)
 
 ***
 
