@@ -25,32 +25,24 @@ eSolutions Hub is a private member facing portal site that uses one single sing-
 > * Invite only registration.
 > * Single sign-in account
 > * Uses Multi-Factor Authentication
-> * Uses OWIN Identity Module/Middle-ware Authentication
+> * Uses OWIN Identity Module/Middle-ware Authentication/Authorization
 
 
 
 2. **Member Admin User Access**
 > * Member Admin users are furnish with the ability to invite additional users within the company
 
-3. **Sr. Specialist Access Page**
-> * List of Request/Payment Logs Ready For QA.
-> * Claim Pending Logs or Release Log back to Specialist.
-> * Create New Invoice per Request Log or Payment Log.
-> * Claim Pending Logs or Release Logs back to Pending Queue.
-> * Update/Edit Request Logs.
-> * Update/Edit Payment Logs.
-> * Request and Payment Log Timeline.
+3. **NTCA Admin Users**
+> * Admin users are furnished with the ability to add/update NTCA Masters users.
+> * Admin users are furnished with the ability to add/update other NTCA Admin users.
 
-4. **Metrics**
-> * Real-Time Request and Payment Inventory Metrics.
-> * Real-Time Week-To-Date Request/Payment Production.
-> * Real-Time Year-To-Date Request/Payment Production.
+4. **NTCA Master Users**
+> * Master users are furnished with the ability to invite new member users
+> * Master users are furnished with the ability to update/delete existing member users
 
-5. **Reports**
-> * Specialist Request/Payment Reports - Retrieve Reports via Fiscal Week or Date Range
-> * Request/Payment Activity Tracking - Retrieve Reports via Fiscal Week or Date Range
-> * Request/Payment Inventory - Real Time List 
-> * Invoice Activity Report - Retrieve Reports via Fiscal Week or Date Range
+
+
+
 
 
 
