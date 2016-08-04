@@ -24,21 +24,13 @@ eSolutions Hub is a private member facing portal site that uses one single sing-
 1. **Security**
 > * Invite only registration.
 > * Single sign-in account
-> * Uses 2-Factor Authentication
-> * Uses OWIN Identity Module/Middle-ware
+> * Uses Multi-Factor Authentication
+> * Uses OWIN Identity Module/Middle-ware Authentication
 
 
-2. **Specialist Access Page**
-> * Search participant information via SSN, Alt-Id, or Name (Search engine linked directly from Triune Database)
-> * Each Logs provides Request, Payment, and Invoice History
-> * Retrieve Request Logs via Pending, Completed, or Active Logs.
-> * Retrieve Payment Logs via Pending, Completed, or Active Logs.
-> * Create New Request or Payment Logs.
-> * Create New Invoice per Request Log or Payment Log.
-> * Claim Pending Logs or Release Logs back to Pending Queue.
-> * Update/Edit Request Logs.
-> * Update/Edit Payment Logs.
-> * Request and Payment Log Timeline.
+
+2. **Member Admin User Access**
+> * Member Admin users are furnish with the ability to invite additional users within the company
 
 3. **Sr. Specialist Access Page**
 > * List of Request/Payment Logs Ready For QA.
