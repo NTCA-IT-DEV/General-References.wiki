@@ -92,3 +92,5 @@ Development/Testing
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-3-Day-3-Alpha-Test" target="_blank">Sprint-3 Day-3 Alpha Test</a> (Available 06-16-2016) **DONE**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/PAC-Sprint-3-Exploratory-Testing-(Chrome-only)" target="_blank">Sprint-3 Exploratory Alpha Test</a> (Available 05-12-2016) **DONE**
 
+
+>**BETA**
