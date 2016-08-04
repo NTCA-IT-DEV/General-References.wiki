@@ -22,8 +22,10 @@ eSolutions Hub is a private member facing portal site that uses one single sing-
 ### FEATURES
 
 1. **Security**
-> * Hosted internally and only accessible inside the NTCA network.
-> * Add/Edit/Update Access Rights to users
+> * Invite only registration.
+> * Single sign-in account
+> * Uses 2-Factor Authentication
+> * Uses OWIN Identity Module/Middle-ware
 
 
 2. **Specialist Access Page**
