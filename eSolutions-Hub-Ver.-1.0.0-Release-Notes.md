@@ -1,4 +1,4 @@
-## RELEASE-1 VER 1.0.0 - Feb 20, 2015
+## RELEASE-1 VER 1.0.0 - Sep. 17, 2015
 
 * [INTRODUCTION](#introduction)
 * [DETAILS](#details)
