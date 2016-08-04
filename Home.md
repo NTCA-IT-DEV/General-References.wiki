@@ -95,4 +95,4 @@ Development/Testing
 
 >**BETA**
 
-> * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">BETA</a> (Available 04-07-2016) **DONE**
+> * <a href="https://ntcasystems.visualstudio.com/DefaultCollection/BroadbandPAC/BroadbandPAC%20Team/_testManagement?planId=2273&suiteId=2274&_a=tests" target="_blank">BETA</a> (Available 07-11-2016) **DONE**
