@@ -22,14 +22,28 @@ The Broadband PAC application allows NTCA Member Companies to easily setup recur
 
 ### FEATURES
 
-1. **Security**
-> * Single Login using eSolutions Hub
+1. **eSolutions Hub Statistics**
+> * Overview of eSolutions Hub Statics
+> * Daily, Weekly, and Monthly traffic for each application (Logins, Views, Users, Members)
+> * Traffic breakdowns for each applications (Views, Users, Members, Return rate)
+> * 2 Fiscal Months of trending charts
 
 
 
 
-2. **Member Company Access - Landing Page**
-> * Summary page - shows lifetime, year to date contributions, and transaction history.
+2. **eSolutions Admin Tool**
+> * Downloadable eSolutions Access Report to date in CSV format
+> * Keyword Search and Retrieve users invite and registration data
+> * Extend active invitation function
+> * Resend active invitation function
+> * Delete active invitation function
+> * Update/Edit Registered Phone/Contact info function
+> * Unlock currently locked user function
+> * Review unique Access IP's
+> * Review Security Questions (Admin Access Only)
+> * Review Member groups
+> * Review active logs 
+> * Review User's activity
 
 
 
