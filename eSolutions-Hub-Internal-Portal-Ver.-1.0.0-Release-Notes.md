@@ -11,7 +11,7 @@
 
 
 ### INTRODUCTION
-An internal facing application for NTCA users that serves administrative funtionality for eSolutions Hub. The goal is to furnish global admin tools for application that requires internal network functionality that gain access to internal services.
+An internal facing application for NTCA users that serves administrative functionality for eSolutions Hub. The goal is to furnish global admin tools for application that requires internal network functionality that gain access to internal services.
 
 ### DETAILS
 >* Release Date: **July 20, 2016 1:00 PM UTC**
@@ -47,11 +47,13 @@ An internal facing application for NTCA users that serves administrative funtion
 
 
 
-3. **NTCA Access - Landing Page**
-> * NTCA Landing Page - shows year to date contributions, monthly cycle chart, pending transactions, total contributions 
+3. **Broadband PAC Admin Tool**
+> * Downloadable CSV for Vocus for each Contribution
+> * Add/Delete NTCA Bank ACH info (Admin Access Only)
+> * Review ACH Transfer logs
+> * Optional Update to Participant List using CSV Import
 
-4. **Broadband PAC Admin Tool**
-> * eSolutions Hub - Internal Portal (internal application and only accessible inside NTCA network)
+
 
 
 
