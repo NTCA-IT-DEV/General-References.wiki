@@ -14,8 +14,8 @@
 * [eSolutions Hub - Internal Portal](#esolutions-hub--internal-portal)
 
 **Application Batch Services:**
-* ACH PAC Batch
-* PAC Email Notifiy
+* PAC ACH Service 
+* PAC Email Notify Service
 
 **Application Libraries:**
 * eSolutions Encryption KeyChain
