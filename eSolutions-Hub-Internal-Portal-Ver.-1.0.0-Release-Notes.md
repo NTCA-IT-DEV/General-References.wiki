@@ -11,7 +11,7 @@
 
 
 ### INTRODUCTION
-The Broadband PAC application allows NTCA Member Companies to easily setup recurring contributions using the online automated ACH process.
+An internal facing application for NTCA users that serves administrative funtionality for eSolutions Hub. The goal is to furnish global admin tools for application that requires internal network functionality that gain access to internal services.
 
 ### DETAILS
 >* Release Date: **July 20, 2016 1:00 PM UTC**
