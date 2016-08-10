@@ -55,4 +55,6 @@ Project Information link requires Team Services or VSO (Visual Studio Online) ac
 
 
 ### eSolutions Hub - Internal Portal
+> * **[Project Information](https://ntcasystems.visualstudio.com/eSolutions%20Hub%20-%20Internal%20Portal/_welcome?name=eSolutions%20Hub%20-%20Internal%20Portal&repositoryType=0&path=%24%2FeSolutions%20Hub%20-%20Internal%20Portal%2FREADME.md&_a=view)**
+
 1. [Release Notes: R1-Ver 1.0.0 - Jul. 20, 2016]()
