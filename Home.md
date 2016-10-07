@@ -67,7 +67,7 @@ Development/Testing
 
 > Test Cases are accessible using the following account itdevtestuser001@outlook.com.  Please request the password from your SCRUM Master.
 
-* <a href="" target="_blank">**R&S Funding**</a>
+* <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/R&S-Funding-Test-Cases" target="_blank">**R&S Funding**</a>
 
 ## 5. Completed Test-Cases
 
