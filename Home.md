@@ -73,5 +73,5 @@ Development/Testing
 
 > Test Cases are accessible using the following account itdevtestuser001@outlook.com.  Please request the password from your SCRUM Master.
 
-* <a href="" target="_blank">**BroadbandPAC**</a>
+* <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/Broadband-PAC---Test-Cases" target="_blank">**BroadbandPAC**</a>
 
