@@ -79,9 +79,9 @@ Development/Testing
 
 >**DEFAULT MEMBER COMPANY:** Test Cases are base on member company access, please set the default company required for the application your testing.  Go to your eSolutions Profile page to change default company.
 
-1. **R&S Funding (rFund)**
+1. ###R&S Funding (rFund)
 
-> **Alpha Testing**
+
 
 ---
 2. **Broadband PAC**
