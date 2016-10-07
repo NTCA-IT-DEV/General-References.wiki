@@ -6,13 +6,13 @@
 
 >**WHAT IS EXPLORATORY TESTING?** It's a adhoc testing with the purpose to find bugs.  Gives testers the opportunity to freely explore the application with the purpose of discovering bugs and other relative recommendation for improvement while using the tool to collectively capture and document findings.
 
->* Application Test Site : <a href="https://NCDEV/" target="_blank">NCDEV</a>
+>* Application Test Site : <a href="http://NCDEV/" target="_blank">NCDEV</a>
 
 
 ### STEPS
 1. Watch Video Tutorial (check link above)
 2. Install Plugin Tool for Chrome
-3. Login to Application Test Site : <a href="https://NCDEV/" target="_blank">NCDEV</a>
+3. Goto to the Application Test Site : <a href="https://NCDEV/" target="_blank">NCDEV</a>
 4. Explore the application and document!
 5. Don't forget to click submit bugs or task when using the tool before closing the browser.
 
