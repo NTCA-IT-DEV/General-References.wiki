@@ -3,7 +3,10 @@
 
 ### Key Objects: Day 1 Alpha Test
 
-* Test ACH Account Create/Update/Delete Functionality
+* Navigate to AppCental landing page and update profile
+* Pre-Funding Contribution functionality
+* Apply Interest functionality
+* Retroactive Pre-Funding Contribution functionality
 
 
 
