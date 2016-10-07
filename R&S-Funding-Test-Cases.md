@@ -16,7 +16,7 @@
 
 
 
-> * <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2909&suiteId=2910&_a=tests" target="_blank">Sprint-1 Day-1 Alpha Test</a> (Available 10-07-2016) 
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-1-Alpha-Testing-Day-1" target="_blank">Sprint-1 Day-1 Alpha Test</a> (Available 10-07-2016) 
 
 
 
