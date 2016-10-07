@@ -24,7 +24,7 @@ Use the following member company assigned to you for testing.
 
 ### Tester's Interest Rates
 
-User the following interest to the specific month required for testing.
+Use the following interest to the specific month required for testing.
 
 |Name|%|Month|
 |---|---|---|
