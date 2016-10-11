@@ -2,7 +2,7 @@
 
 ### Test Site/Assigned Environment
 
-* <a href="http://nctest" target="_blank">Http://NCTEST</a>
+* <a href="http://nctest" target="_blank">http://NCTEST</a>
 
 ### Key Objectives: Day 2 Alpha Test
 
