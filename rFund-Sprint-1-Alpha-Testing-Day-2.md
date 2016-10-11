@@ -1,8 +1,5 @@
 ### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2937&suiteId=2938&_a=tests"> -Click here for Day 2 Test Cases-</a> 
 
-### Test Site/Assigned Environment
-
-* <a href="http://nctest" target="_blank">http://NCTEST</a>
 
 ### Key Objectives: Day 2 Alpha Test
 
@@ -10,6 +7,11 @@
 * Pre-Funding Contribution functionality
 * Apply Interest functionality
 * Retroactive Pre-Funding Contribution functionality (fixes included - check below)
+
+### Test Site/Assigned Environment
+
+* <a href="http://nctest" target="_blank">http://NCTEST</a>
+
 
 ---
 > ### **Reference values below are required for testing**
