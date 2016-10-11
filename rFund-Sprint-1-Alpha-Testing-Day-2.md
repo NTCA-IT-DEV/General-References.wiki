@@ -40,6 +40,6 @@ Use the following interest to the specific month required for testing.
 
 ### FEATURES (UPDATES)
 
-| | Description |
+| | Description |-|
 |-----|-------|---|
 |1| Decimals are set to MidpointRounding To Even|When a number is halfway between two others, it is rounded toward the nearest even number|
