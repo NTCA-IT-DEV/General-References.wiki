@@ -25,5 +25,5 @@
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/R&S-Funding-Sprint-1---Exploratory-Testing" target="_blank">Sprint-1 Exploratory Test</a> (Available 10-07-2016) 
 
 
-2.**BETA**
+3.**BETA**
 
