@@ -47,6 +47,6 @@ Use the following interest to the specific month required for testing.
 
 ### KNOWN ISSUES (FIXES)
 
-| | Description |-|
+| | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1| Running balance issue in transaction history||
+|1| Running balance issue in transaction history during retroactive pre-funding contribution. |New Pre-Funding Contribution|
