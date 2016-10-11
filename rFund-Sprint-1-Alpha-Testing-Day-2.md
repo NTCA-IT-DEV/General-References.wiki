@@ -43,3 +43,10 @@ Use the following interest to the specific month required for testing.
 | | Description |-|
 |-----|-------|---|
 |1| Decimals are set to MidpointRounding To Even|When a number is halfway between two others, it is rounded toward the nearest even number|
+
+
+### KNOWN ISSUES (FIXES)
+
+| | Description |-|
+|-----|-------|---|
+|1| Running balance issue in transaction history||
