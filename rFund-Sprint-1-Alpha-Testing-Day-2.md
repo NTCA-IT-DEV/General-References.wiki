@@ -6,7 +6,7 @@
 * Navigate to AppCental landing page and update profile
 * Pre-Funding Contribution functionality
 * Apply Interest functionality
-* Retroactive Pre-Funding Contribution functionality
+* Retroactive Pre-Funding Contribution functionality (fixes included - check below)
 
 ---
 > ### **Reference values below are required for testing**
