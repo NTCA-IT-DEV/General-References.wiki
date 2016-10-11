@@ -11,7 +11,7 @@
 ---
 > ### **Reference values below are required for testing**
 
-### Tester's Member Company
+### Users Member Company
 
 Use the following member company assigned to you for testing.
 
@@ -22,7 +22,7 @@ Use the following member company assigned to you for testing.
 |Sarah Sharpe|32517|
 |Chris Brunton|2520|
 
-### Tester's Interest Rates
+### Users Interest Rates
 
 Use the following interest to the specific month required for testing.
 
