@@ -1,0 +1,40 @@
+### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2909&suiteId=2910&_a=tests"> -Click here for Day 1 Test Cases-</a> 
+
+
+### Key Objects: Day 1 Alpha Test
+
+* Navigate to AppCental landing page and update profile
+* Pre-Funding Contribution functionality
+* Apply Interest functionality
+* Retroactive Pre-Funding Contribution functionality
+
+---
+> ### **Reference values below are required for testing**
+
+### Tester's Member Company
+
+Use the following member company assigned to you for testing.
+
+|Name|Member Number|
+|---|---|
+|Scott Gardner|11536|
+|Robert Parker|16743|
+|Sarah Sharpe|32517|
+|Chris Brunton|2520|
+
+### Tester's Interest Rates
+
+Use the following interest to the specific month required for testing.
+
+|Name|%|Month|
+|---|---|---|
+|Scott Gardner|Any amount|July 2016|
+|Robert Parker|Any amount|August 2016|
+|Sarah Sharpe|Any amount|September 2016|
+|Chris Brunton|Any amount|October 2016|
+
+
+***
+
+**Updates, Fixes, Features**
+
