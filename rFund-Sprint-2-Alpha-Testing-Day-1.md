@@ -1,7 +1,7 @@
 ### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2937&suiteId=2938&_a=tests"> -Click here for Day 1 Test Cases-</a> 
 
 
-### Key Objectives: Day 2 Alpha Test
+### Key Objectives: Day 1 Alpha Test
 
 * Retroactive Pre-Funding Contribution functionality 
 * Review Status functionality
