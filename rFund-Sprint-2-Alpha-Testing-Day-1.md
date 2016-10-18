@@ -46,11 +46,11 @@ Use the following interest to the specific month required for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1| Decimals are set to MidpointRounding To Even|When a number is halfway between two others, it is rounded toward the nearest even number|
+|*||
 
 
 ### KNOWN ISSUES (FIXES)
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1| Running balance issue in transaction history during retroactive pre-funding contribution. |New Pre-Funding Contribution|
+|*| ||
