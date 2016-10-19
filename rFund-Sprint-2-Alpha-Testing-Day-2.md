@@ -1,0 +1,56 @@
+### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2980&suiteId=2981&_a=tests" target="_blank"> -Click here for Day 2 Test Cases-</a> 
+
+
+### Key Objectives: 
+
+* Retroactive Pre-Funding Contribution functionality 
+* Review Status functionality
+* Member Statement functionality
+
+### Test Site/Assigned Environment
+
+* <a href="http://nctest" target="_blank">http://NCTEST</a>
+
+
+---
+> ### **Reference values below are required for testing**
+
+### Users Member Company
+
+Use the following member company assigned to you for testing.
+
+|Name|Member Number|
+|---|---|
+|Scott Gardner|11536|
+|Robert Parker|16743|
+|Sarah Sharpe|32517|
+|Chris Brunton|2520|
+
+### Users Interest Rates
+
+Use the following interest to the specific month required for testing.
+
+|Name|%|Month|
+|---|---|---|
+|Scott Gardner|Any amount|July 2016|
+|Robert Parker|Any amount|August 2016|
+|Sarah Sharpe|Any amount|September 2016|
+|Chris Brunton|Any amount|October 2016|
+
+
+***
+
+**Updates, Fixes, Features**
+
+### FEATURES (UPDATES)
+
+| | Description |-|
+|-----|-------|---|
+|*||
+
+
+### KNOWN ISSUES (FIXES)
+
+| | ISSUE |FUNCTIONALITY|
+|-----|-------|---|
+|*| ||
