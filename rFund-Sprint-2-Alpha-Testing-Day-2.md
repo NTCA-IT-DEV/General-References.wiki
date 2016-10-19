@@ -46,7 +46,8 @@ Use the following interest to the specific month required for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|Member Statement beginning balance|Beginning balance for all Member Company in 2016 starts @ $0.0|
+|1|Member Statement Year-To-Date beginning balance|Beginning balance for all Member Company in 2016 starts @ $0.0|
+|2|Member Statement field Realized & Unrealized Gains/(Losses) update|Change to Gains/(Losses)|
 
 
 ### KNOWN ISSUES (FIXES)
