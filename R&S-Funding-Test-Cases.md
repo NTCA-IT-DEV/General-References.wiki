@@ -3,7 +3,7 @@
 >1. NTCA internal network
 >2. If this is your first time accessing test cases please watch the How-To Video tutorials [(Click Here)](https://github.com/NTCA-IT-DEV/General-References/wiki#3-how-to-video-tutorials)
 
->**CAUTION:** Please logout of visual studio and log back in with test case account.  You are required to use the **Test Case Account** above to access your test.
+>**CAUTION:** Please logout of visual studio and log back in with the test case account.  You are required to use the **Test Case Account** above to access your test.
 
 >**IMPORTANT:** Popups are required for the test cases!  Please be mindful of the Popup Block warnings, and make sure you allow Popups on the page.
 
