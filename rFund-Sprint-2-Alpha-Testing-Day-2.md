@@ -46,11 +46,11 @@ Use the following interest to the specific month required for testing.
 
 | | Description |-|
 |-----|-------|---|
-|*||
+|1|Member Statement beginning balance|Beginning balance for all Member Company in 2016 starts @ $0.0|
 
 
 ### KNOWN ISSUES (FIXES)
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|*| ||
+|1|Pre-Funding Contribution History running balance is including the interest amount. |Pre-Funding Contribution|
