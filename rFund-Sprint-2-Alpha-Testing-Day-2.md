@@ -3,9 +3,9 @@
 
 ### Key Objectives: 
 
-* Retroactive Pre-Funding Contribution functionality 
+* Retroactive Pre-Funding Contribution functionality (Check fixes & updates)
 * Review Status functionality
-* Member Statement functionality
+* Member Statement functionality (Check fixes & updates)
 
 ### Test Site/Assigned Environment
 
