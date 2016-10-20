@@ -3,9 +3,11 @@
 
 ### Key Objectives: 
 
+* Pre-Funding Contribution functionality
+* Apply Interest functionality
 * Retroactive Pre-Funding Contribution functionality (Check fixes & updates)
 * Review Status functionality
-* Member Statement functionality (Check fixes & updates)
+* Member Statement functionality
 
 ### Test Site/Assigned Environment
 
@@ -46,8 +48,7 @@ Use the following interest to the specific month required for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|Member Statement Year-To-Date beginning balance|Beginning balance for all Member Company in 2016 starts @ $0.0|
-|2|Member Statement field Realized & Unrealized Gains/(Losses) update|Change to Gains/(Losses)|
+|*|||
 
 
 ### KNOWN ISSUES (FIXES)
