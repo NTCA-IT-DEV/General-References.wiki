@@ -5,9 +5,9 @@
 
 Regression testing on the following items:
 
-* Pre-Funding Contribution functionality
+* Pre-Funding Contribution functionality (Check fixes & updates)
 * Apply Interest functionality
-* Retroactive Pre-Funding Contribution functionality (Check fixes & updates)
+* Retroactive Pre-Funding Contribution functionality 
 * Review Status functionality
 * Member Statement functionality
 
