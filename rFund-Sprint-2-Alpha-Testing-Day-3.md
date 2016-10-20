@@ -57,4 +57,4 @@ Use the following interest to the specific month required for testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Pre-Funding Contribution Cap limit only allows value less than the stated limit amount |Pre-Funding Contribution Validation|
+|1|Pre-Funding Contribution amount only allows value less than the stated cap limit amount |Pre-Funding Contribution Validation|
