@@ -36,9 +36,9 @@ Use the following interest to the specific month required for testing.
 
 |Name|%|Month|
 |---|---|---|
-|Scott Gardner|Any amount|July 2016|
+|Sarah Sharpe|Any amount|July 2016|
 |Robert Parker|Any amount|August 2016|
-|Sarah Sharpe|Any amount|September 2016|
+|Scott Gardner|Any amount|September 2016|
 |Chris Brunton|Any amount|October 2016|
 
 
