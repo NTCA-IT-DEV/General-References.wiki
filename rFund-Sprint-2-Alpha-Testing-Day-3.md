@@ -3,6 +3,8 @@
 
 ### Key Objectives: 
 
+Regression testing on the following items:
+
 * Pre-Funding Contribution functionality
 * Apply Interest functionality
 * Retroactive Pre-Funding Contribution functionality (Check fixes & updates)
