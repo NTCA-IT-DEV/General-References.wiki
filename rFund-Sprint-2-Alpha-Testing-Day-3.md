@@ -55,4 +55,4 @@ Use the following interest to the specific month required for testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Pre-Funding Contribution History running balance is including the interest amount. |Pre-Funding Contribution|
+|1|Pre-Funding Contribution Cap limit only allows value less than the state limit amount |Pre-Funding Contribution Validation|
