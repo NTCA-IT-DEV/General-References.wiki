@@ -3,7 +3,7 @@
 
 ### Key Objectives: 
 
-Regression testing on the following items:
+Testing the following items:
 
 * Pre-Funding Contribution functionality 
 * Apply Interest functionality
