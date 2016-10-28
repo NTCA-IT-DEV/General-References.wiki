@@ -20,7 +20,8 @@
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-1-Alpha-Testing-Day-2" target="_blank">Sprint-1 Day-2 Alpha Test</a> (Available 10-11-2016) **COMPLETED**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-2-Alpha-Testing-Day-1" target="_blank">Sprint-2 Day-1 Alpha Test</a> (Available 10-18-2016) **COMPLETED**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-2-Alpha-Testing-Day-2" target="_blank">Sprint-2 Day-2 Alpha Test</a> (Available 10-19-2016) **COMPLETED**
-> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-2-Alpha-Testing-Day-3" target="_blank">Sprint-2 Day-3 Alpha Test</a> (Available 10-20-2016)
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-2-Alpha-Testing-Day-3" target="_blank">Sprint-2 Day-3 Alpha Test</a> (Available 10-20-2016) **COMPLETED**
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-2-Alpha-Testing-Day-3" target="_blank">Sprint-3 Day-1 Alpha Test</a> (Available 10-28-2016)
 
 
 2.**Exploratory Testing**
