@@ -57,6 +57,7 @@ Use the following interest to the specific month required for testing.
 |4|Quarterly Statements Per Member Request| Location in Create Statement Page|
 |5|Annual Statement Per Member Request| Located in Create Statement Page|
 |6|Generate Custom Statement Per Member Request base on custom Start/End dates| Located in Create Statement Page|
+|7|Quick links to last retrieve member data | Ability to queue last retrieve member and bind with quick links|
 
 ### FEATURES (UPDATES)
 
