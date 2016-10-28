@@ -47,6 +47,17 @@ Use the following interest to the specific month required for testing.
 
 **Updates, Fixes, Features**
 
+### FEATURES (NEW)
+
+| | Description |-|
+|-----|-------|---|
+|1|Create Statement Page||
+|2|Statement Layout| Template used for all statement types|
+|3|Monthly Statements Per Member Request| Located in Create Statement Page|
+|4|Quarterly Statements Per Member Request| Location in Create Statement Page|
+|5|Annual Statement Per Member Request| Located in Create Statement Page|
+|6|Generate Custom Statement Per Member Request base on custom Start/End dates| Located in Create Statement Page|
+
 ### FEATURES (UPDATES)
 
 | | Description |-|
