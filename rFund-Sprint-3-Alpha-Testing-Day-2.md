@@ -62,4 +62,4 @@ Use the following interest to the specific month required for testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|*| ||
+|1|In statement detail section, the transaction running balance is not reflecting overall amount in every transaction entry |Custom Data Range Statement|
