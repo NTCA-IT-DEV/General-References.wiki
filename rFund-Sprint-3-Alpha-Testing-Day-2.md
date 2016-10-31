@@ -29,16 +29,7 @@ Use the following member company assigned to you for testing.
 |Sarah Sharpe|32517|
 |Chris Brunton|2520|
 
-### Users Interest Rates
 
-Use the following interest to the specific month required for testing.
-
-|Name|%|Month|
-|---|---|---|
-|Sarah Sharpe|Any amount|July 2016|
-|Robert Parker|Any amount|August 2016|
-|Scott Gardner|Any amount|September 2016|
-|Chris Brunton|Any amount|October 2016|
 
 
 ***
