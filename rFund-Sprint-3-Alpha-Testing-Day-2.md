@@ -62,4 +62,5 @@ Use the following interest to the specific month required for testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|In statement detail section, the transaction running balance is not reflecting overall amount in every transaction entry |Custom Data Range Statement|
+|1|In statement detail section, the transaction running balance is not reflecting overall amount in every transaction entry |Custom Date Range Statement|
+|2|Statement % value in change is not reflecting the true change amount| % Value in Change section of statement|
