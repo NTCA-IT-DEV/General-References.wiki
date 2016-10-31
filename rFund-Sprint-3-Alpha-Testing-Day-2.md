@@ -1,12 +1,10 @@
-### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2999&suiteId=3000&_a=tests" target="_blank"> -Click here for Day 1 Test Cases-</a> 
+### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=3030&suiteId=3031&_a=tests" target="_blank"> -Click here for Day 2 Test Cases-</a> 
 
 
 ### Key Objectives: 
 
 Testing the following items:
 
-* Pre-Funding Contribution functionality 
-* Apply Interest functionality
 * Review Status functionality
 * Recent Member Statement functionality
 * Create Statement (Monthly, Quarterly, Annually, and Custom) functionality
@@ -51,13 +49,7 @@ Use the following interest to the specific month required for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|Create Statement Page||
-|2|Statement Layout| Template used for all statement types|
-|3|Monthly Statements Per Member Request| Located in Create Statement Page|
-|4|Quarterly Statements Per Member Request| Location in Create Statement Page|
-|5|Annual Statement Per Member Request| Located in Create Statement Page|
-|6|Generate Custom Statement Per Member Request base on custom Start/End dates| Located in Create Statement Page|
-|7|Quick links to last retrieve member data | Ability to queue last retrieve member and bind with quick links|
+|*| ||
 
 ### FEATURES (UPDATES)
 
