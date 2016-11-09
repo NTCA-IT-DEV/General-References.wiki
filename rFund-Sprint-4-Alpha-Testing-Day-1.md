@@ -63,4 +63,4 @@ Use the following member company assigned to you for testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|*| ||
+|1|Custom Statement date range running balance issue |Custom Statement Date Range Function|
