@@ -24,6 +24,8 @@ Testing the following items:
 
 Use the following member company assigned to you for testing.
 
+
+
 |Name|Member Number|Month|
 |---|---|---|
 |Sarah Sharpe|11722|June|
@@ -44,6 +46,7 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
+|!|Month limit change from June to May 2016 for testing purpose only|Test data purposes|
 |1|Debit/Credit Surcharge page||
 |2|List of available billing data| Billing data loaded from Triune DB Reporting|
 |3|Load available month billing data| load selected billing data per month|
