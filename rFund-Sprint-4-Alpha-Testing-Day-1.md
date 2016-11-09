@@ -47,8 +47,9 @@ Use the following member company assigned to you for testing.
 |1|Debit/Credit Surcharge page||
 |2|List of available billing data| Billing data loaded from Triune DB Reporting|
 |3|Load available month billing data| load selected billing data per month|
-|4|List of applied surcharges from prior months| Stored applied surcharge data|
-|5|Load applied month surcharge data ||
+|4|Apply surcharge data to the billing month|Applies surcharge values to active member pool|
+|5|List of applied surcharges from prior months| Stored applied surcharge data|
+|6|Load applied month surcharge data ||
 
 
 ### FEATURES (UPDATES)
