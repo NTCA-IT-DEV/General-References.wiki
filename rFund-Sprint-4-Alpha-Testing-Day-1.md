@@ -13,6 +13,7 @@ Testing the following items:
 
 ### Test Site/Assigned Environment
 
+* Chrome Browser
 * <a href="http://nctest" target="_blank">http://NCTEST</a>
 
 
