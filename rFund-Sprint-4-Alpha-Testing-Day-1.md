@@ -56,7 +56,7 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
-|*|||
+|1|Statement Layout| Template used for all statement types|
 
 
 ### KNOWN ISSUES (FIXES)
