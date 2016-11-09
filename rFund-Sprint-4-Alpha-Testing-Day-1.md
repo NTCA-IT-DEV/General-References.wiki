@@ -7,8 +7,7 @@ Testing the following items:
 
 * Pre-Funding Contribution functionality 
 * Apply Interest functionality
-* Review Status functionality
-* Recent Member Statement functionality
+* Apply Surcharge (NEW)
 * Create Statement (Monthly, Quarterly, Annually, and Custom) functionality
 
 
