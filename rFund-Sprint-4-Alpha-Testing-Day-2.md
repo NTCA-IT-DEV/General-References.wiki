@@ -46,7 +46,6 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
-|!|Minimum Month limit change from June to May 2016 for testing purpose only|Test data purposes|
 |*|||
 
 
@@ -54,7 +53,7 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|Statement Layout designed for standard mailing envelopes| Template used for all statement types|
+|1|Statement transaction details update| Added (+/-) to Gains/Losses description, Added /Surcharge to Deduction description|
 
 
 ### KNOWN ISSUES (FIXES)
