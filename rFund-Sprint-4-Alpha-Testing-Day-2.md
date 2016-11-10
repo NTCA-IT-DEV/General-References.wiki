@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=3051&suiteId=3052&_a=tests" target="_blank"> -Click here for Day 1 Test Cases-</a> 
+### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=3088&suiteId=3089&_a=tests" target="_blank"> -Click here for Day 2 Test Cases-</a> 
 
 
 ### Key Objectives: 
@@ -7,7 +7,7 @@ Testing the following items:
 
 * Pre-Funding Contribution functionality 
 * Apply Interest functionality
-* Apply Surcharge (NEW)
+* Apply Surcharge 
 * Create Statement (Monthly, Quarterly, Annually, and Custom) functionality
 
 
@@ -47,13 +47,7 @@ Use the following member company assigned to you for testing.
 | | Description |-|
 |-----|-------|---|
 |!|Minimum Month limit change from June to May 2016 for testing purpose only|Test data purposes|
-|1|Debit/Credit Surcharge page||
-|2|List of available billing data| Billing data loaded from Triune DB Reporting|
-|3|Load available month billing data| load selected billing data per month|
-|4|Custom functions to submit surcharge amount to NTCA, SMC and FRS||
-|5|Apply surcharge data to the billing month|Applies surcharge values to active member pool|
-|6|List of applied surcharge data from prior months| Stored applied surcharge data|
-|7|Load and preview applied surcharge data ||
+|*|||
 
 
 ### FEATURES (UPDATES)
