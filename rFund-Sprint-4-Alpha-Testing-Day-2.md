@@ -10,7 +10,7 @@ Testing the following items:
 |1|Pre-Funding Contribution functionality |Regression|
 |2|Apply Interest functionality|Regression|
 |3|Apply Surcharge functionality|Regression|
-|4|Create Statement (Monthly, Quarterly, Annually, and Custom) functionality|New updates/fixes available|
+|4|Create Statement (Monthly, Quarterly, Annually, and Custom) functionality|New updates/fixes available (CHECK BELOW FOR DETAILS)|
 
 
 ### Test Site/Assigned Environment
