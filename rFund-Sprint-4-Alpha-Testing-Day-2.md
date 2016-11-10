@@ -63,4 +63,6 @@ Use the following member company assigned to you for testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Custom Statement date range running balance issue |Custom Statement Date Range Function|
+|1|Statement starting balance on custom date |Custom Statement Date Range Function|
+|2|Statement available list for Monthly/Quarterly|Statements|
+|3|Member account balance to-date not reflecting against transaction history balance|Pre-Funding Contribution/Review Status page|
