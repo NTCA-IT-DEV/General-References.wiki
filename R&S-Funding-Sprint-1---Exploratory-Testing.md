@@ -1,6 +1,6 @@
 ### <a href="https://youtu.be/qP38kV6RD3E" target="_blank"> How-To Setup Exploratory Tool Plugin Video Tutorial</a> 
 
-### Exploratory testing tool name has been change to "Test & Feedback"
+### (NAME CHANGE) Exploratory tool is now called "Test & Feedback"
 
 >**REQUIRED:**   If this is your first time using this tool, please follow the video tutorial above.
 
