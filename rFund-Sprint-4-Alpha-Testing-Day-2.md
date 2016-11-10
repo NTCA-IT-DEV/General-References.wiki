@@ -55,7 +55,8 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|Statement transaction details update| Added (+/-) to Gains/Losses description, Added /Surcharge to Deduction description|
+|1|Statement transaction details update| Added (+/-) to Gains/Losses description|
+|2|Statement transaction details update| Added /Surcharge to Deduction description|
 
 
 ### KNOWN ISSUES (FIXES)
