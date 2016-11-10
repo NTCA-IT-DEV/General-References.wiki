@@ -5,10 +5,12 @@
 
 Testing the following items:
 
-* Pre-Funding Contribution functionality 
-* Apply Interest functionality
-* Apply Surcharge 
-* Create Statement (Monthly, Quarterly, Annually, and Custom) functionality (New fix check below)
+|#|Functionality|Status|
+|---|---|---|
+|1|Pre-Funding Contribution functionality |Regression|
+|2|Apply Interest functionality|Regression|
+|3|Apply Surcharge functionality|Regression|
+|4|Create Statement (Monthly, Quarterly, Annually, and Custom) functionality|New fix available|
 
 
 ### Test Site/Assigned Environment
