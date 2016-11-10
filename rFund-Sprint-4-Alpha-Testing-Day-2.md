@@ -5,7 +5,7 @@
 
 Testing the following items:
 
-|#|Functionality|Status|
+|#|Functionality|Type|
 |---|---|---|
 |1|Pre-Funding Contribution functionality |Regression|
 |2|Apply Interest functionality|Regression|
