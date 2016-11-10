@@ -8,7 +8,7 @@ Testing the following items:
 * Pre-Funding Contribution functionality 
 * Apply Interest functionality
 * Apply Surcharge 
-* Create Statement (Monthly, Quarterly, Annually, and Custom) functionality
+* Create Statement (Monthly, Quarterly, Annually, and Custom) functionality (New fix check below)
 
 
 ### Test Site/Assigned Environment
