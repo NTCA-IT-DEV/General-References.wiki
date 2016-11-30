@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=3088&suiteId=3089&_a=tests" target="_blank"> -Click here for Day 2 Test Cases-</a> 
+### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=3088&suiteId=3089&_a=tests" target="_blank"> -Click here for Day 1 Test Cases-</a> 
 
 
 ### Key Objectives: 
@@ -7,10 +7,10 @@ Testing the following items:
 
 |#|Functionality|Type|
 |---|---|---|
-|1|Pre-Funding Contribution functionality |Regression|
+|1|Prefunding Contribution functionality |Regression|
 |2|Apply Interest functionality|Regression|
 |3|Apply Surcharge functionality|Regression|
-|4|Create Statement (Monthly, Quarterly, Annually, and Custom) functionality|New updates/fixes available (CHECK BELOW FOR DETAILS)|
+|4|Prefunding Adjustments|NEW|
 
 
 ### Test Site/Assigned Environment
