@@ -10,8 +10,8 @@ Testing the following items:
 |1|Prefunding Contribution functionality |Regression|
 |2|Apply Interest functionality|Regression|
 |3|Apply Surcharge functionality|Regression|
-|4|Prefunding Adjustments|NEW|
-|5|Interest Applied Adjustment|NEW|
+|4|Prefunding Adjustments functionality|NEW|
+|5|Interest Applied Adjustment functionality|NEW|
 
 ### Test Site/Assigned Environment
 
