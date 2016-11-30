@@ -31,7 +31,7 @@ Use the following member company assigned to you for testing.
 |Name|Member Number|Month|
 |---|---|---|
 |Sarah Sharpe|11722|June|
-|Robert Parker|1524|July
+|Chris Lendrim|1524|July
 |Scott Gardnew|2520|Aug|
 |Jenna Houston|14518|Sep|
 |Tammy Woody|4515|Oct|
