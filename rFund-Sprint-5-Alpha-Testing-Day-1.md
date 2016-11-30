@@ -55,14 +55,11 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|Statement transaction details update| Added (+/-) to Gains/Losses description|
-|2|Statement transaction details update| Added /Surcharge to Deduction description|
+|*|||
 
 
 ### KNOWN ISSUES (FIXES)
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Statement starting balance on custom date |Custom Statement Date Range Function|
-|2|Statement available list for Monthly/Quarterly|Statements|
-|3|Member account balance to-date not reflecting against transaction history balance|Pre-Funding Contribution/Review Status page|
+|*|||
