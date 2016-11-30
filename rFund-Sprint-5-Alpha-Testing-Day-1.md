@@ -49,7 +49,7 @@ Use the following member company assigned to you for testing.
 | | Description |-|
 |-----|-------|---|
 |1|Interest Adjustment functionality|Ability to adjust previously applied interest rate|
-|1|Adjustment functionality for earnings, deductions, and contributions |(Per Member) Ability to add adjustment to the previously interest applied month.|
+|1|Adjustment functionality to prefunding earnings, deductions, and contributions |(Per Member) Ability to add adjustment to the previously interest applied month.|
 
 
 ### FEATURES (UPDATES)
