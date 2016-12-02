@@ -7,7 +7,7 @@ Testing the following items:
 
 |#|Functionality|Type|
 |---|---|---|
-|1|Reports - Prefunding Receivabales |NEW|
+|1|Reports - Prefunding Receivables|NEW|
 |2|Reports - Transaction History |NEW|
 |3|Reports - Statement Summary|NEW|
 |4|Reports - Prefunding Extract|NEW|
