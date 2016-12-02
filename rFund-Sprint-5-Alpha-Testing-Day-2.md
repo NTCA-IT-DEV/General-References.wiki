@@ -7,11 +7,11 @@ Testing the following items:
 
 |#|Functionality|Type|
 |---|---|---|
-|1|Prefunding Contribution functionality |Regression|
-|2|Apply Interest functionality|Regression|
-|3|Apply Surcharge functionality|Regression|
-|4|Prefunding Adjustments functionality|NEW|
-|5|Interest Applied Adjustment functionality|NEW|
+|1|Reports - Prefunding Receivabales |NEW|
+|2|Reports - Transaction History |NEW|
+|3|Reports - Statement Summary|NEW|
+|4|Reports - Prefunding Extract|NEW|
+|5|Member Statements|Regression|
 
 ### Test Site/Assigned Environment
 
