@@ -22,7 +22,7 @@ Testing the following items:
 ###  rFund User Access Matrix
 
 |Type||-|Manager|Sr. Specialist|Specialist|Spectator|
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |Page|Prefunding Contribution|True||||
 |Page|Apply Interest |True||||
 |Page|Review Status|True||||
