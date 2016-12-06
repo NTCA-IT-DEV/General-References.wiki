@@ -23,21 +23,23 @@ Testing the following items:
 
 |Ref|Type|-|Manager|Sr. Specialist|Specialist|Spectator|
 |---|---|---|---|---|---|---|
-|1|Page|Prefunding Contribution|True||||
-|2|Page|Apply Interest |True||||
-|3|Page|Review Status|True||||
-|4|Page|Create Statements|True||||
-|5|Page|Debit/Credit Surcharge|True||||
-|6|Page|Reports|True||||
-|7|Page|Access Restrictions|True||||
+|1|Page|Prefunding Contribution|True|True|||
+|2|Page|Apply Interest |True|True|||
+|3|Page|Review Status|True|True|||
+|4|Page|Create Statements|True|True|||
+|5|Page|Debit/Credit Surcharge|True|True|||
+|6|Page|Reports|True|True|||
+|7|Page|Access Restrictions|True|False|||
 |-|||||||
-|1|Function|Add New Contribution|True||||
-|1|Function|Add Adjustments|True||||
-|2|Function|Apply New Interest|True||||
-|2|Function|Interest Adjustment|True||||
-|5|Function|Load Surcharge|True||||
-|5|Function|Apply Surcharge|True||||
-|7|Function|Prefunding Data Extract|True||||
+|1|Function|Add New Contribution|True|True|||
+|1|Function|Add Adjustments|True|False|||
+|2|Function|Apply New Interest|True|False|||
+|2|Function|Interest Adjustment|True|False|||
+|5|Function|Load Surcharge|True|True|||
+|5|Function|Apply Surcharge|True|True|||
+|4,7|Function|Print or Download PDF|True|True|||
+|4,7|Download CSV|True|True||||
+|7|Function|Prefunding Data Extract|True|True|||
 
 
 
