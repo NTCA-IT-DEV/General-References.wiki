@@ -21,9 +21,16 @@ Testing the following items:
 
 ###  rFund User Access Matrix
 
-|-|Manager|Sr. Specialist|Specialist|Spectator|
+|Type||-|Manager|Sr. Specialist|Specialist|Spectator|
 |---|---|---|---|---|
-|Prefunding Contribution Page|True||||
+|Page|Prefunding Contribution|True||||
+|Page|Apply Interest |True||||
+|Page|Review Status|True||||
+|Page|Create Statements|True||||
+|Page|Debit/Credit Surcharge|True||||
+|Page|Reports|True||||
+|Page|Access Restrictions|True||||
+
 
 
 
