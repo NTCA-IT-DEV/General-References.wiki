@@ -24,7 +24,7 @@ Testing the following items:
 |Ref|Type|-|Manager|Sr. Specialist|Specialist|Spectator|
 |---|---|---|---|---|---|---|
 |1|Page|Prefunding Contribution|True|True|True|True|
-|2|Page|Apply Interest |True|True|False||
+|2|Page|Apply Interest |True|True|False|False|
 |3|Page|Review Status|True|True|True|True|
 |4|Page|Create Statements|True|True|False|False|
 |5|Page|Debit/Credit Surcharge|True|True|False|False|
