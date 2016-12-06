@@ -7,11 +7,8 @@ Testing the following items:
 
 |#|Functionality|Type|
 |---|---|---|
-|1|Reports - Prefunding Receivables|NEW|
-|2|Reports - Transaction History |NEW|
-|3|Reports - Statement Summary|NEW|
-|4|Reports - Prefunding Extract|NEW|
-|5|Member Statements|Regression|
+|1|Access Restrictions|NEW|
+
 
 ### Test Site/Assigned Environment
 
@@ -20,22 +17,13 @@ Testing the following items:
 
 
 ---
-> ### **Reference values below are required for testing**
+> ### **Reference below are required for testing**
 
-### Users Member Company 
-
-Use the following member company assigned to you for testing.
+###  rFund User Access Matrix
 
 
 
-|Name|Member Number|Month|
-|---|---|---|
-|Sarah Sharpe|11722|June|
-|Chris Lendrim|1524|July
-|Scott Gardnew|2520|Aug|
-|Jenna Houston|14518|Sep|
-|Tammy Woody|4515|Oct|
-|Chris Brunton|13576|Nov|
+
 
 
 
@@ -48,7 +36,7 @@ Use the following member company assigned to you for testing.
 
 | | Description |-|
 |-----|-------|---|
-|*|||
+|1|Access Restriction Functionality|Grants and remove access to the following (Manager, Sr Specialist, Specialist, Spectator|
 
 
 ### FEATURES (UPDATES)
