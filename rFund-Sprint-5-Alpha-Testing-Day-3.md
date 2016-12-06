@@ -1,0 +1,65 @@
+### <a href="https://ntcasystems.visualstudio.com/rFund/rFund%20Team/_testManagement?planId=3155&suiteId=3156&_a=tests" target="_blank"> -Click here for Day 2 Test Cases-</a> 
+
+
+### Key Objectives: 
+
+Testing the following items:
+
+|#|Functionality|Type|
+|---|---|---|
+|1|Reports - Prefunding Receivables|NEW|
+|2|Reports - Transaction History |NEW|
+|3|Reports - Statement Summary|NEW|
+|4|Reports - Prefunding Extract|NEW|
+|5|Member Statements|Regression|
+
+### Test Site/Assigned Environment
+
+* Chrome Browser
+* <a href="http://nctest" target="_blank">http://NCTEST</a>
+
+
+---
+> ### **Reference values below are required for testing**
+
+### Users Member Company 
+
+Use the following member company assigned to you for testing.
+
+
+
+|Name|Member Number|Month|
+|---|---|---|
+|Sarah Sharpe|11722|June|
+|Chris Lendrim|1524|July
+|Scott Gardnew|2520|Aug|
+|Jenna Houston|14518|Sep|
+|Tammy Woody|4515|Oct|
+|Chris Brunton|13576|Nov|
+
+
+
+
+***
+
+**Updates, Fixes, Features**
+
+### FEATURES (NEW)
+
+| | Description |-|
+|-----|-------|---|
+|*|||
+
+
+### FEATURES (UPDATES)
+
+| | Description |-|
+|-----|-------|---|
+|*|||
+
+
+### KNOWN ISSUES (FIXES)
+
+| | ISSUE |FUNCTIONALITY|
+|-----|-------|---|
+|*|||
