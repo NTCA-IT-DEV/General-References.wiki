@@ -38,7 +38,7 @@ Testing the following items:
 |5|Function|Load Surcharge|True|True|||
 |5|Function|Apply Surcharge|True|True|||
 |4,7|Function|Print or Download PDF|True|True|||
-|4,7|Download CSV|True|True||||
+|4,7|Function|Download CSV|True|True|True||
 |7|Function|Prefunding Data Extract|True|True|||
 
 
