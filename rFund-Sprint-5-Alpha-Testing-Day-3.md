@@ -21,7 +21,7 @@ Testing the following items:
 
 ###  rFund User Access Matrix
 
-|#|Type|-|Manager|Sr. Specialist|Specialist|Spectator|
+|Ref|Type|-|Manager|Sr. Specialist|Specialist|Spectator|
 |---|---|---|---|---|---|---|
 |1|Page|Prefunding Contribution|True||||
 |2|Page|Apply Interest |True||||
@@ -33,6 +33,11 @@ Testing the following items:
 |-|||||||
 |1|Function|Add New Contribution|True||||
 |1|Function|Add Adjustments|True||||
+|2|Function|Apply New Interest|True||||
+|2|Function|Interest Adjustment|True||||
+|5|Function|Load Surcharge|True||||
+|5|Function|Apply Surcharge|True||||
+|7|Function|Prefunding Data Extract|True||||
 
 
 
