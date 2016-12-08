@@ -30,9 +30,5 @@
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Sprint-5-Alpha-Testing-Day-3" target="_blank">Sprint-5 Day-3 Alpha Test</a> (Available 12-06-2016) 
 
 
-2.**Exploratory Testing**
-> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/R&S-Funding-Sprint-1---Exploratory-Testing" target="_blank">Exploratory Test</a> (Available 10-07-2016) 
-
-
-3.**BETA**
+2.**BETA**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 1 (December 8-9, 2016)
