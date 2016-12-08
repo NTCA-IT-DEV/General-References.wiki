@@ -32,3 +32,13 @@
 
 2.**BETA**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 1 (December 8-9, 2016)
+
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 2 (December 12, 2016)
+
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 3 (December 13, 2016)
+
+
+
+
+**Exploratory Testing**
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/R&S-Funding-Sprint-1---Exploratory-Testing" target="_blank">Exploratory Test</a> (Available 10-07-2016) 
