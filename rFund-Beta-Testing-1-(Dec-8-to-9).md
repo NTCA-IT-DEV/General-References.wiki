@@ -6,7 +6,7 @@ Due to the intended usage of the application beta testing will mostly be explora
 
 1. Freely explore the application with the purpose of discovering bugs
 2. Capture and document your findings with clear description and email to wcamanse@ntca.org
-3. (Optional) Capture and document your findings using the exploratory tool.
+3. (Optional) Capture and document your findings using the exploratory tool.  <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/R&S-Funding-Sprint-1---Exploratory-Testing">Click here for instructions</a>
 
 
 
