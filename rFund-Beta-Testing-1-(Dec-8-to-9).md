@@ -2,14 +2,11 @@ NOTICE:
 
 Due to the intended usage of the application beta testing will mostly be exploratory testing.
 
-
 ### Key Objectives: 
 
-Testing the following items:
+*** Freely explore the application with the purpose of discovering bugs**
 
-|#|Functionality|Type|
-|---|---|---|
-|1|Access Restrictions|NEW|
+
 
 
 ### Test Site/Assigned Environment
