@@ -1,4 +1,6 @@
-### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=3210&suiteId=3211&_a=tests" target="_blank"> -Click here for Day 3 Test Cases-</a> 
+NOTICE:
+
+Due to the intended usage of the application beta testing will mostly be exploratory testing.
 
 
 ### Key Objectives: 
