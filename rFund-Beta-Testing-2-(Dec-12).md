@@ -1,6 +1,6 @@
 NOTICE:
 
-Due to the intended usage of the application beta testing will mostly involve exploratory testing.
+Due to the intended usage of the application beta testing will mostly involve exploratory testing.  No time limits or frequency.
 
 ### Key Objectives: 
 
