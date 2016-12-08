@@ -5,7 +5,7 @@ Due to the intended usage of the application beta testing will mostly be explora
 ### Key Objectives: 
 
 1. Freely explore the application with the purpose of discovering bugs
-2. Capture and document your findings with clear description to what happen and email to wcamanse@ntca.org
+2. Capture and document your findings with clear description and email to wcamanse@ntca.org
 3. (Optional) Capture and document your findings using the exploratory tool.
 
 
