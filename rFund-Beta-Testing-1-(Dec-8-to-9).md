@@ -1,10 +1,10 @@
 NOTICE:
 
-Due to the intended usage of the application beta testing will mostly involve exploratory testing.
+Due to the intended usage of the application beta testing will mostly involve exploratory testing.  No time limits or frequency.
 
 ### Key Objectives: 
 
-1. Freely explore the application with the purpose of discovering bugs
+1. Freely explore the application with the purpose of discovering bugs.
 2. Capture and document your findings with clear description and email to wcamanse@ntca.org
 3. (Optional) Capture and document your findings using the exploratory tool.  <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/R&S-Funding-Sprint-1---Exploratory-Testing">Click here for instructions</a>
 
