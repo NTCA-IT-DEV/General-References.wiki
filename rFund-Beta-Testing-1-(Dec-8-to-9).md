@@ -1,6 +1,6 @@
 NOTICE:
 
-Due to the intended usage of the application beta testing will mostly be exploratory testing.
+Due to the intended usage of the application beta testing will mostly involve exploratory testing.
 
 ### Key Objectives: 
 
