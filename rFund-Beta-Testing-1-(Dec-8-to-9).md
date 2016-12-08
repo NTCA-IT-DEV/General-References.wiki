@@ -4,7 +4,7 @@ Due to the intended usage of the application beta testing will mostly be explora
 
 ### Key Objectives: 
 
-** Freely explore the application with the purpose of discovering bugs**
+**Freely explore the application with the purpose of discovering bugs**
 
 
 
