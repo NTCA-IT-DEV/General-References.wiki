@@ -44,7 +44,8 @@ Compiled data in test environment are from previous alpha testing.
 
 | | Description |-|
 |-----|-------|---|
-|1|||
+|1|Prefunding Contribution page|Notional account info layout update|
+|2|Review Status page|Notional account info layout update|
 
 
 ### KNOWN ISSUES (FIXES)
