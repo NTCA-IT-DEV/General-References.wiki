@@ -32,10 +32,8 @@
 
 2.**BETA Testing**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 1 (December 8-9, 2016)
-
-> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 2 (December 12, 2016)
-
-> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-1-(Dec-8-to-9)" target="_blank">Beta Testing 3 (December 13, 2016)
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-2-(Dec-12)" target="_blank">Beta Testing 2 (December 12, 2016)
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Beta-Testing-3-(Dec-13)" target="_blank">Beta Testing 3 (December 13, 2016)
 
 
 
