@@ -31,13 +31,13 @@ Compiled data in test environment are from previous alpha testing.
 
 ***
 
-**Updates, Fixes, Features**
+**Build Updates, Fixes, Features**
 
 ### FEATURES (NEW)
 
 | | Description |-|
 |-----|-------|---|
-|1|Access Restriction Functionality|Grants and remove access to the following (Manager, Sr Specialist, Specialist, Spectator|
+||*|||
 
 
 ### FEATURES (UPDATES)
@@ -51,4 +51,4 @@ Compiled data in test environment are from previous alpha testing.
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|*|||
+|1|Transaction History Reports to PDF and CSV issues. PDF can only generate up to 12 pages, please group your transaction history to achieve desired result|Transaction History Reports|
