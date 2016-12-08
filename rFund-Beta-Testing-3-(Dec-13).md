@@ -44,12 +44,11 @@ New Compiled data to simulate production usage.
 
 | | Description |-|
 |-----|-------|---|
-|1|Prefunding Contribution page|Notional account info layout update|
-|2|Review Status page|Notional account info layout update|
+||*|||
 
 
 ### KNOWN ISSUES (FIXES)
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Transaction History Reports to PDF and CSV issues. PDF can only generate up to 12 pages, please group your transaction history to achieve desired result|Transaction History Reports|
+||*|||
