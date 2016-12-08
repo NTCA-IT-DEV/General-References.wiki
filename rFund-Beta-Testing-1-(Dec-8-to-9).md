@@ -21,7 +21,7 @@ Due to the intended usage of the application beta testing will mostly be explora
 
 ### Testing Data
 
-> Compiled data in test environment are from previous alpha testing.
+Compiled data in test environment are from previous alpha testing.
 
 
 
