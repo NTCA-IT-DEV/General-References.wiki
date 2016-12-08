@@ -18,7 +18,7 @@ Due to the intended usage of the application beta testing will mostly be explora
 
 
 
-> ### **Working Data**
+### **Working Data**
 
 ###  rFund User Access Matrix
 
