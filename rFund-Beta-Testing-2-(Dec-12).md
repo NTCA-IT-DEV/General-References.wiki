@@ -46,7 +46,7 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 | | Description |-|
 |-----|-------|---|
-||*|||
+|1|Apply Interest to balance in negative|Restricts applying interest to a member with negative balance||
 
 ### KNOWN ISSUES (FIXES)
 
