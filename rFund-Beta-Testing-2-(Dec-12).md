@@ -39,7 +39,7 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 | | Description |-|
 |-----|-------|---|
-|1||||
+|1|R&S Funding Charts.  Notional Balance To-Date, Quarterly Details, Monthly Details, Ending Balance Snapshots, PDF Processing Statement Queues|Dashboard Page|
 
 
 ### FEATURES (UPDATES)
