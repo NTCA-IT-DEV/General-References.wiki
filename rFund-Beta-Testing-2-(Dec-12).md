@@ -21,7 +21,9 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 ### Testing Data
 
-New Compiled data to simulate production usage.
+* New Compiled transactions from production data
+* Empty database
+
 
 
 
@@ -37,7 +39,7 @@ New Compiled data to simulate production usage.
 
 | | Description |-|
 |-----|-------|---|
-||*|||
+|1||||
 
 
 ### FEATURES (UPDATES)
