@@ -46,7 +46,8 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 | | Description |-|
 |-----|-------|---|
-|1|Apply Interest to balance in negative|Restricts applying interest to a member with negative balance||
+|1|Apply Interest to balance in negative|Restricts applying interest to members with negative balance|
+|2|Surcharge amount set to $0|All surcharge applied are with a value of $0|
 
 ### KNOWN ISSUES (FIXES)
 
