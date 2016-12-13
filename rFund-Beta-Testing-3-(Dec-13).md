@@ -46,7 +46,7 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 | | Description |-|
 |-----|-------|---|
-|1|Surcharge amount set by the billing amount|All surcharge applied are based on billing amount|
+|1|Surcharge amount set by the billing amount (Test Billing Data)|All surcharge applied are based on billing amount|
 
 ### KNOWN ISSUES (FIXES)
 
