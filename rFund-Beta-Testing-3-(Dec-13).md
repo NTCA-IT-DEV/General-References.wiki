@@ -21,7 +21,7 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 ### Testing Data
 
-* New Compiled transactions from production data
+* Updated transaction data from production 
 * Empty database
 
 
@@ -39,15 +39,14 @@ Due to the intended usage of the application beta testing will mostly involve ex
 
 | | Description |-|
 |-----|-------|---|
-|1|R&S Funding Charts.  Notional Balance To-Date, Quarterly Details, Monthly Details, Ending Balance Snapshots, PDF Processing Statement Queues|Dashboard Page|
+||*|||
 
 
 ### FEATURES (UPDATES)
 
 | | Description |-|
 |-----|-------|---|
-|1|Apply Interest to balance in negative|Restricts applying interest to members with negative balance|
-|2|Surcharge amount set to $0|All surcharge applied are with a value of $0|
+|1|Surcharge amount set by the billing amount|All surcharge applied are based on billing amount|
 
 ### KNOWN ISSUES (FIXES)
 
