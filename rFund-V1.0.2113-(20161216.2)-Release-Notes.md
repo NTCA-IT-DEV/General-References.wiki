@@ -9,7 +9,7 @@
 
 
 ### INTRODUCTION
-rPAY is a web-based application used to record and track the status of illustration requests and payment requests associated with the R&S Program. rPAY provides R&S staff the information they need to quickly and efficiently manage production data, and provides tool and information to support groups such as BRU Reps, and MRMs.
+rFund (R&S Funding) is a web application tool used by NTCA Staff, to track and manage NTCA members Notional Account for that have opted to prefund their R&S surcharge contributions. The R&S surcharge is owed by all Members participating in the plan and equals 50% of the contribution rate (as of August 2015) multiplied by the current eligible pension payroll amount. This will be calculated by the billing system (currently Benefit Connector but it will be Ariel in the future). Members that opted to prefund will have their surcharge paid from the Notional Account and be exempt from Variable Rate PBGC Premiums. The Notional Account refers to the balance of money remaining from prefunding contributions minus surcharge contributions plus interest. It will need to be tracked for each Member.
 
 
 ### DETAILS
