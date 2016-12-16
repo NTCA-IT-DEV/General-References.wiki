@@ -1,4 +1,4 @@
-## RELEASE-1 V1.0.2113 (20161216.2) - Dec. 15, 2016
+## Version 1.0.2113 (20161216.2) - Dec. 15, 2016
 
 * [INTRODUCTION](#introduction)
 * [DETAILS](#details)
