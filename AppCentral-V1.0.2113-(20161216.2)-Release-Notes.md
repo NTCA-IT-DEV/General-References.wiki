@@ -9,7 +9,7 @@
 
 
 ### INTRODUCTION
-AppCentral web application serves as the central platform for internal applications developed within the ASP.NET Framework with optional extension links to other framework.  The application furnishes seamless access using Windows Authentication and only accessible through the NTCA network domain.
+AppCentral web application serves as the central platform for internal applications developed within the ASP.NET Framework with optional extension links to other framework.  The application provides seamless access using Windows Authentication and only accessible through the NTCA network domain.
 
 
 ### DETAILS
