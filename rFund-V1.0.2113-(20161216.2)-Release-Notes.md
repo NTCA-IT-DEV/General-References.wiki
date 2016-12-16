@@ -25,20 +25,20 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 > * Search Prefunding details via member number or name
 > * Add new Prefunding Contribution
 > * Add Adjustment to previously applied interest month
-> * Review Prefunding History
-> * Review Transaction History
+> * Preview Prefunding History
+> * Preview Transaction History
 
 2. **Apply Interest**
-> * Review Previously applied interest rates
+> * Preview Previously applied interest rates
 > * Apply New Interest 
 > * Adjust Previously Applied Interest rate
-> * Review Interest History
+> * Preview Interest History
 
 3. **Review Status**
 > * Search details via member number or name
-> * Review Member's Information details (Est. Annual Payroll, Surcharge Rate, and Total Participants)
-> * Review Member's Notional Account Information
-> * Review Transaction History
+> * Preview Member's Information details (Est. Annual Payroll, Surcharge Rate, and Total Participants)
+> * Preview Member's Notional Account Information
+> * Preview Transaction History
 
 4. **Create Statements**
 > * Search details via member number or name
@@ -54,7 +54,7 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 > * Apply Surcharge Data
 
 6. **Reports: Prefunding Receivables Report**
-> * Review Current Prefunding Receivables
+> * Preview Current Prefunding Receivables
 > * PDF, CSV Download Options
 
 7. **Reports: Transaction History**
@@ -71,10 +71,14 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 
 10. **Access Restrications**
 > * Restrict access to application
-> * Review rFund user access
+> * Preview rFund user access
 > * Promote/Demote Manager, Sr. Specialist, Specialist, and Spectator functionality
 
-
+11. **Dashboard**
+> * Preview R&S Funding Member highlights (Total R&S Members, Participants, & Receivables)
+> * Preview Notional Balance To Date (Monthly Deduction, Gains/Losses, Contribution, and Ending Balance Chart)
+> * Preview Ending Balance Snapshot (Current vs Previous Month)
+> * Preview PDF Processing In-Queue (Statements)
 
 
 
