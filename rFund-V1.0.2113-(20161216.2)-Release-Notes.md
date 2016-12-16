@@ -15,48 +15,55 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 ### DETAILS
 >* Release Date: **Decemeber 15, 2016**
 >* Version: **1.0.2113 (20161216.2)**
->* Site : http:\\NCPROD (Internal Application) 
+>* Site : http://NCPROD (Internal Application) 
 
 
 
 ### FEATURES
 
-1. **Security**
-> * Hosted internally and only accessible inside the NTCA network.
-> * Add/Edit/Update Access Rights to users
+1. **Prefuding Contributions**
+> * Search Prefunding details via member number or name
+> * Add new Prefunding Contribution
+> * Add Adjustment to previously applied interest month
+> * Review Prefunding History
+> * Review Transaction History
+
+2. **Apply Interest**
+> * Review Previously applied interest rates
+> * Apply New Interest 
+> * Adjust Previously Applied Interest rate
+> * Review Interest History
+
+3. **Review Status**
+> * Search details via member number or name
+> * Review Member's Information details (Est. Annual Payroll, Surcharge Rate, and Total Participants)
+> * Review Member's Notional Account Information
+> * Review Transaction History
+
+4. **Create Statements**
+> * Search details via member number or name
+> * Monthly Statements On-Demand, Monthly Generated PDF's, and CSV
+> * Quarterly Statements On-Demand, Monthly Generated PDF's, and CSV
+> * Annual Statements On-Demand, Monthly Generated PDF's, and CSV
+> * Custom Date Range Statement generator
 
 
-2. **Specialist Access Page**
-> * Search participant information via SSN, Alt-Id, or Name (Search engine linked directly from Triune Database)
-> * Each Logs provides Request, Payment, and Invoice History
-> * Retrieve Request Logs via Pending, Completed, or Active Logs.
-> * Retrieve Payment Logs via Pending, Completed, or Active Logs.
-> * Create New Request or Payment Logs.
-> * Create New Invoice per Request Log or Payment Log.
-> * Claim Pending Logs or Release Logs back to Pending Queue.
-> * Update/Edit Request Logs.
-> * Update/Edit Payment Logs.
-> * Request and Payment Log Timeline.
+5. **Debit/Credit Surcharge**
+> * Load Current Surcharge bill data
+> * Load Previously Applied Surcharge Data
+> * Apply Surcharge Data
 
-3. **Sr. Specialist Access Page**
-> * List of Request/Payment Logs Ready For QA.
-> * Claim Pending Logs or Release Log back to Specialist.
-> * Create New Invoice per Request Log or Payment Log.
-> * Claim Pending Logs or Release Logs back to Pending Queue.
-> * Update/Edit Request Logs.
-> * Update/Edit Payment Logs.
-> * Request and Payment Log Timeline.
+6. **Reports: Prefunding Receivables Report **
+> *  Review Current Prefunding Receivables
+> *  PDF, CSV Download Options
 
-4. **Metrics**
-> * Real-Time Request and Payment Inventory Metrics.
-> * Real-Time Week-To-Date Request/Payment Production.
-> * Real-Time Year-To-Date Request/Payment Production.
+7. **Reports: Transaction History **
+> * Query via Date Range
+> * PDF & CSV Download Options
 
-5. **Reports**
-> * Specialist Request/Payment Reports - Retrieve Reports via Fiscal Week or Date Range
-> * Request/Payment Activity Tracking - Retrieve Reports via Fiscal Week or Date Range
-> * Request/Payment Inventory - Real Time List 
-> * Invoice Activity Report - Retrieve Reports via Fiscal Week or Date Range
+
+
+
 
 
 
