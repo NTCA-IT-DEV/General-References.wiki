@@ -53,14 +53,18 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 > * Load Previously Applied Surcharge Data
 > * Apply Surcharge Data
 
-6. **Reports: Prefunding Receivables Report **
+6. **Reports: Prefunding Receivables Report**
 > * Review Current Prefunding Receivables
 > * PDF, CSV Download Options
 
-7. **Reports: Transaction History **
-> * Query via Date Range
+7. **Reports: Transaction History**
+> * Query Transactions via Date Range (All members)
 > * PDF & CSV Download Options
 
+7. **Reports: Statement Summary**
+> * Monthly Statements Summary On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Quarterly Statements Summary  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Annual Statements Summary  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
 
 
 
