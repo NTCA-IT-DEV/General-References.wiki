@@ -12,6 +12,7 @@
 **Internal Applications:**
 * [rPAY](#rpay)
 * [eSolutions Hub - Internal Portal](#esolutions-hub--internal-portal)
+* [rFund (R&S Funding)]()
 
 **Application Batch Services:**
 * PAC ACH Service 
