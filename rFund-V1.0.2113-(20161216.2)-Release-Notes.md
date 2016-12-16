@@ -61,12 +61,13 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 > * Query Transactions via Date Range (All members)
 > * PDF & CSV Download Options
 
-7. **Reports: Statement Summary**
+8. **Reports: Statement Summary**
 > * Monthly Statements Summary On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
 > * Quarterly Statements Summary  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
 > * Annual Statements Summary  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
 
-
+9. **Reports: Prefunding Data To Date Extract**
+> * Member Prefunding Data compiled monthly and downloadable via CSV
 
 
 
