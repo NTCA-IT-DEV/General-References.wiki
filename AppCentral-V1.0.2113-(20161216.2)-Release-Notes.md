@@ -1,0 +1,93 @@
+## Version 1.0.2113 (20161216.2) - Dec. 15, 2016
+
+* [INTRODUCTION](#introduction)
+* [DETAILS](#details)
+* [FEATURES](#features)
+* [KNOWN ISSUES](#known-issues)
+* [ISSUES RESOLVED IN THIS RELEASE](#issues-resolve-in-this-release)
+
+
+
+### INTRODUCTION
+AppCentral web application serves as the central platform for internal applications developed within the ASP.NET Framework with extended links to other framework.  The application furnishes seamless access using Windows Authentication and only accessible through the NTCA network domain.
+
+
+### DETAILS
+>* Release Date: **Decemeber 15, 2016**
+>* Version: **1.0.2113 (20161216.2)**
+>* Site : http://NCPROD (Internal Application) 
+
+
+
+### FEATURES
+
+1. **Prefuding Contributions**
+> * Search Prefunding details via member number or name
+> * Add new Prefunding Contribution
+> * Add Adjustment to previously applied interest month
+> * Preview Prefunding History
+> * Preview Transaction History
+
+2. **Apply Interest**
+> * Preview Previously applied interest rates
+> * Apply New Interest 
+> * Adjust Previously Applied Interest rate
+> * Preview Interest History
+
+3. **Review Status**
+> * Search details via member number or name
+> * Preview Member's Information details (Est. Annual Payroll, Surcharge Rate, and Total Participants)
+> * Preview Member's Notional Account Information
+> * Preview Transaction History
+
+4. **Create Statements**
+> * Search details via member number or name
+> * Monthly Statements Downloadable via On-Demand, Monthly Generated PDF's, and CSV
+> * Quarterly Statements Downloadable via On-Demand, Monthly Generated PDF's, and CSV
+> * Annual Statements Downloadable via On-Demand, Monthly Generated PDF's, and CSV
+> * Custom Date Range Statement generator
+
+
+5. **Debit/Credit Surcharge**
+> * Load Current Surcharge bill data
+> * Load Previously Applied Surcharge Data
+> * Apply Surcharge Data
+
+6. **Reports: Prefunding Receivables Report**
+> * Preview Current Prefunding Receivables
+> * PDF, CSV Download Options
+
+7. **Reports: Transaction History**
+> * Query Transactions via Date Range (All members)
+> * PDF & CSV Download Options
+
+8. **Reports: Statement Summary**
+> * Monthly Statements Summary Downloadable via On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Quarterly Statements Summary Downloadable via  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Annual Statements Summary Downloadable via  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+
+9. **Reports: Prefunding Data To Date Extract**
+> * Member Prefunding Data compiled monthly and downloadable via CSV
+
+10. **Access Restrictions**
+> * Restrict access to application
+> * Preview rFund user access
+> * Promote/Demote Manager, Sr. Specialist, Specialist, and Spectator functionality
+
+11. **Dashboard**
+> * Preview R&S Funding Member highlights (Total R&S Members, Participants, & Receivables)
+> * Preview Notional Balance To Date (Monthly Deduction, Gains/Losses, Contribution, and Ending Balance Chart)
+> * Preview Ending Balance Snapshot (Current vs Previous Month)
+> * Preview PDF Processing In-Queue (Statements)
+
+
+
+
+### KNOWN ISSUES
+
+No known issues reported at this time. (Initial Release)
+
+
+### ISSUES RESOLVED IN THIS RELEASE
+
+No issues resolved in this release. (Initial Release)
