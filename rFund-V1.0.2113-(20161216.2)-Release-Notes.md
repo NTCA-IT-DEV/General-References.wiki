@@ -69,7 +69,10 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 9. **Reports: Prefunding Data To Date Extract**
 > * Member Prefunding Data compiled monthly and downloadable via CSV
 
-
+10. **Access Restrications**
+> * Restrict access to application
+> * Review rFund user access
+> * Promote/Demote Manager, Sr. Specialist, Specialist, and Spectator functionality
 
 
 
