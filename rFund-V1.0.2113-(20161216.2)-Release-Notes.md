@@ -42,9 +42,9 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 
 4. **Create Statements**
 > * Search details via member number or name
-> * Monthly Statements On-Demand, Monthly Generated PDF's, and CSV
-> * Quarterly Statements On-Demand, Monthly Generated PDF's, and CSV
-> * Annual Statements On-Demand, Monthly Generated PDF's, and CSV
+> * Monthly Statements Downloadable via On-Demand, Monthly Generated PDF's, and CSV
+> * Quarterly Statements Downloadable via On-Demand, Monthly Generated PDF's, and CSV
+> * Annual Statements Downloadable via On-Demand, Monthly Generated PDF's, and CSV
 > * Custom Date Range Statement generator
 
 
@@ -62,9 +62,9 @@ rFund (R&S Funding) is a web application tool for NTCA R&S Staff.  It will be us
 > * PDF & CSV Download Options
 
 8. **Reports: Statement Summary**
-> * Monthly Statements Summary On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
-> * Quarterly Statements Summary  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
-> * Annual Statements Summary  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Monthly Statements Summary Downloadable via On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Quarterly Statements Summary Downloadable via  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
+> * Annual Statements Summary Downloadable via  On-Demand, Monthly Generated PDF's, CSV, and compiled Member Monthly Statements (Zip)
 
 9. **Reports: Prefunding Data To Date Extract**
 > * Member Prefunding Data compiled monthly and downloadable via CSV
