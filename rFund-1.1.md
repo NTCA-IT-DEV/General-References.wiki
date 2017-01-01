@@ -48,13 +48,8 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Description of Known Issues|
 |-----|---------------|
-|1|Timeline logs with older dates are not visible|
-|2|Duplicate Request Log Event Edit records created when pressing the 'Enter' key|
-|3|Multiple Print dialog are showing after pressing 'Cancel'|
-|4|Payment Logs : Final Comp. Received field on new Payment Log record.|
-|5|Payment Inventory Report : fixed AltId field to save correctly on Payment Log creation.|
-|6|Request Log Details : fixed Automatic Payment Log creation base on WorkType Actuals, Sum is less than $1000, and Active Events|
-|7|Participant Details : fixed Member Company, Term/Hired Date, and Pension data for participant with multiple records.|
+|1|Prefuding data extract base on "as of" by month to-date are not synchronize with monthly statement summary|
+
 
 
 
