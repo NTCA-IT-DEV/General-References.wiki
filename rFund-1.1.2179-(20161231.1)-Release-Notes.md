@@ -18,7 +18,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 ### DETAILS
 >* Release Date: **Dec. 31, 2016**
->* Version: **1.1.0**
+>* Version: **1.1.2179 (20161231.1)**
 >* Site : http://NCPROD (Internal Application) 
 
 
