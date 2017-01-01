@@ -29,7 +29,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 |----|-----|
 |1| Surcharge billing date are now posted on the 20th day of every month|
 |2| Deduction Adjustment billing date are now posted on the 20th day of every month|
-|3| Member contact details are update to show Member's GM Contact Info|
+|3| Member contact details are updated to show Member's GM Contact Info|
 
 
 
