@@ -57,7 +57,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Resolved|
 |-----|---------------|
-|1| Prefunding data extract base on "as of" month to date are in sync with monthly statement summaries|
+|1| Prefunding data extract base on "as of" month to date are now in sync with monthly statement summaries|
 
 
 
