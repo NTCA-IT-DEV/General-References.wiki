@@ -27,16 +27,9 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 ||Description|
 |----|-----|
-|1| Specialist Payment Report : Quality field is now based on the new QA Rating metric.|
-|2| Specialist Payment Report : Removed Total Event Fields.|
-|3| Specialist Request Report : # of Events will now show the correct event count.|
-|4| Payment Log Details PASS/FAIL : Moved Date-To-Bank control field in PASS/FAIL step.|
-|5| Request Log Details : Record status indicators formating and alignment update.|
-|6| Payment Log Details : Record status indicators formating and alignment update.|
-|7| Payment Log/Request Log Details : Added failed note comments in time-line and note history|
-|8| Participant Details : Update to Member Spouse link between Member Companies|
-|9| Request Log Details : Automatic Payment Log Creation conditions update (Retirement, QDRO, Death, Term < $1000)
-|10|Payment Log Details PASS/FAIL : Updated the Bank Validation requirements without automatically updating current record.|
+|1| Surcharge billing date are now posted on the 20th day of every month|
+|2| Deduction Adjustment billing date are now posted on the 20th day of every month|
+
 
 
 
