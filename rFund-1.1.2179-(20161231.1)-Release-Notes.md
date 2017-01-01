@@ -1,4 +1,4 @@
-## Version 1.1 - Dec. 31, 2016
+## Version 1.1.2179 (20161231.1) - Dec. 31, 2016
 
 * [INTRODUCTION](#introduction)
 * [DETAILS](#details)
