@@ -27,7 +27,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 ||Description|
 |----|-----|
-|1| On-Demand and generated statements - Beginning and ending chart with gains(losses) will only appear when the beginning balance is not zero|
+|1| On-Demand and generated statements - Beginning and ending chart with gains(losses) value only appears when the beginning balance is not zero|
 
 
 
