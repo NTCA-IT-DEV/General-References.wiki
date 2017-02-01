@@ -15,8 +15,7 @@ AppCentral web application serves as the central platform for internal applicati
 ### DETAILS
 >* Release Date: **February 1, 2017**
 >* Version: **4.2.2255 (20170201.1)**
->* Site : http://NCPRODEXT (Internal Application) 
-
+>* Site : https://esolutions.ntca.org
 
 
 ### FEATURES
