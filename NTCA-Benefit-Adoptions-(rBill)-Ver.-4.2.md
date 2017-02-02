@@ -8,7 +8,7 @@
 
 **Application Build and location:** rBill-AlphaCode on Team Foundation Server
 
-**Location of pre-conversion data backups:** \\ncdata.ntca.lan\depts\ITDEV\Adoptions\ProdBackup\PROD-Public_2017-02-01.backup (Postgresql))
+**Location of pre-release data backups:** \\ncdata.ntca.lan\depts\ITDEV\Adoptions\ProdBackup\PROD-Public_2017-02-01.backup (Postgresql))
 
 **Version being released:** 4.2
 **Application Build and location:** rBill 4.2 on Team Foundation Server
