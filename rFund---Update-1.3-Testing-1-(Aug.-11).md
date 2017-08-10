@@ -3,9 +3,7 @@
 
 ### Key Objectives: 
 
-* Retroactive Pre-Funding Contribution functionality (Check fixes & updates)
-* Review Status functionality
-* Member Statement functionality (Check fixes & updates)
+* Test the Surcharge value changes no longer included the waived contribution.
 
 ### Test Site/Assigned Environment
 
