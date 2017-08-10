@@ -24,15 +24,10 @@
 
 **Updates, Fixes, Features**
 
-### FEATURES (UPDATES)
-
-| | Description |-|
-|-----|-------|---|
-
 
 
 ### KNOWN ISSUES (FIXES)
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Pre-Funding Contribution History running balance is including the interest amount. |Pre-Funding Contribution|
+|1|Surcharge value from source data includes the contribution waiver|Surcharge values|
