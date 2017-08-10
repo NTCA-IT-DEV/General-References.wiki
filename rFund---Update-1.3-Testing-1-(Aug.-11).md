@@ -1,4 +1,4 @@
-### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2980&suiteId=2981&_a=tests" target="_blank"> -Click here for Day 2 Test Cases-</a> 
+### <a href="https://ntcasystems.visualstudio.com/rFund/_testManagement?planId=2980&suiteId=2981&_a=tests" target="_blank"> -Click here for Test Cases-</a> 
 
 
 ### Key Objectives: 
