@@ -56,7 +56,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Resolved|
 |-----|---------------|
-|*|*
+|1|Fixed surcharge amount that reconcile against the credit and debit values in Member Surcharge Details page|
 
 
 
