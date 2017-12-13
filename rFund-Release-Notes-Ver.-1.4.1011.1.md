@@ -46,7 +46,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Description of Known Issues|
 |-----|---------------|
-|1|Unable to reconcile surcharge amount against the credit and debit values in Member Surcharge Details page| 
+|1|Issues from previous update (ver 1.3.826.1).   The result of the new query that excludes surcharge data from NTCA GHP waiver fund shows that it's unable to reconcile surcharge amount against the credit and debit values in Member Surcharge Details page| 
 
 
 
