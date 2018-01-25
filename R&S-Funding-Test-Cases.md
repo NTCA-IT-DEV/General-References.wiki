@@ -43,3 +43,6 @@
 
 **Rel. 1.3 - Testing**
 > * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund---Update-1.3-Testing-1-(Aug.-11)" target="_blank">Rel. 1.3 Test</a> (Available 08-10-2017) 
+
+**Rel. 1.5 - Testing**
+> * <a href="https://github.com/NTCA-IT-DEV/General-References/wiki/rFund-Update-1.5-Testing-1-(Jan.-25)" target="_blank">Rel. 1.5 Test</a> (Available 01-25-2018) 
