@@ -30,4 +30,4 @@
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
 |1|Applied Surcharges drop-down did not contains the previously applied surcharges|Drop-down date list|
-|1|Available Billing Data drop-down was empty and did not contain any available billing data|Drop-down date list|
+|2|Available Billing Data drop-down was empty and did not contain any available billing data|Drop-down date list|
