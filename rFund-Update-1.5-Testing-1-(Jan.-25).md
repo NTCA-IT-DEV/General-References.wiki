@@ -3,7 +3,8 @@
 
 ### Key Objectives: 
 
-* Test the Surcharge value changes no longer included the waived contribution.
+* Confirm the Reviewed Applied Surcharge drop-down contains the dates that's been previously applied.
+* Confirm the Available Billing Data drop-down contains the available dates from current month/year to Dec. 2020
 
 ### Test Site/Assigned Environment
 
@@ -28,4 +29,5 @@
 
 | | ISSUE |FUNCTIONALITY|
 |-----|-------|---|
-|1|Surcharge value from source data includes the contribution waiver|Surcharge values|
+|1|Applied Surcharges drop-down did not contains the previously applied surcharges|Drop-down date list|
+|1|Available Billing Data drop-down was empty and did not contain any available billing data|Drop-down date list|
