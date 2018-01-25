@@ -31,3 +31,4 @@
 |-----|-------|---|
 |1|Applied Surcharges drop-down did not contains the previously applied surcharges|Drop-down date list|
 |2|Available Billing Data drop-down was empty and did not contain any available billing data|Drop-down date list|
+|3|Account Interest details in Apply Interest page displayed the wrong year that reflect against the chart|Year Value|
