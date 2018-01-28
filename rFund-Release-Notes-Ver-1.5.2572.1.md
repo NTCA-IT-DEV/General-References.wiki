@@ -1,4 +1,4 @@
-## Version 1.4.1011.1 (20170826.1) - Oct. 11, 2017
+## Version 1.5.2572.1 (20180128.1) - Jan. 28, 2018
 
 * [INTRODUCTION](#introduction)
 * [DETAILS](#details)
