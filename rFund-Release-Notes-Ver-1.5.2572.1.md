@@ -45,7 +45,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Description of Known Issues|
 |-----|---------------|
-|1|Debit/Credit Surcharge (Page) ‐ Available Billing dropdown options are not populating with the corresponding months and year(s). Should display a month and year (October 2017, November 2017 in list form i.e. drop down should be able to handle future dates) for all billed amounts that have not been applied in Benefit Connector  | 
+|1|Debit/Credit Surcharge (Page) ‐ Available Billing drop-down options are not populating with the corresponding months and year(s). Should display a month and year (October 2017, November 2017 in list form i.e. drop down should be able to handle future dates) for all billed amounts that have not been applied in Benefit Connector  | 
 |2|Debit/Credit Surcharge (Page) ‐ Applied Billing Surcharges dropdown options are not populating previously applied surcharge(s).  Should display an option for all months (January 2017, February 2017 in list form i.e. drop down should be able to handle future dates) that have been previously applied in rFUND  |
 |3|Apply Interest (Page) ‐ Details section displays incorrect interest year |
 
@@ -57,7 +57,8 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Resolved|
 |-----|---------------|
-|1|Fixed surcharge amount to reconcile against the credit and debit values in Member Surcharge Details page|
+|1|Bug 3436 (TFS Work Item#) - Debit/Credit Surcharge (Page), Available Billing drop-down option now displays the list of available billing data from Benefit Connector and each item displays month(year).  The drop-down option is dated until December(2020).
+|2|Bug 3436 (TFS Work Item#) - Debit/Credit Surcharge (Page), Applied Billing Surcharge drop-down option now displays the list of previously applied surcharges dates, and each item displays month(year).|
 
 
 
