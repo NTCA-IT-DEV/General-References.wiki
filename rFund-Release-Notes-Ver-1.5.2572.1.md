@@ -45,8 +45,8 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 | |Description of Known Issues|
 |-----|---------------|
-|1|Debit/Credit Surcharge (Page) ‐ Available Billing dropdown options are not populating with the corresponding months and year(s)  > Should display a month and year (October 2017, November 2017 in list form i.e. drop down should be able to handle future dates) for all billed amounts that have not been applied in Benefit Connector  | 
-|2|Debit/Credit Surcharge (Page) ‐ Applied Billing Surcharges dropdown options are not populating previously applied surcharge(s) |
+|1|Debit/Credit Surcharge (Page) ‐ Available Billing dropdown options are not populating with the corresponding months and year(s). Should display a month and year (October 2017, November 2017 in list form i.e. drop down should be able to handle future dates) for all billed amounts that have not been applied in Benefit Connector  | 
+|2|Debit/Credit Surcharge (Page) ‐ Applied Billing Surcharges dropdown options are not populating previously applied surcharge(s).  Should display an option for all months (January 2017, February 2017 in list form i.e. drop down should be able to handle future dates) that have been previously applied in rFUND  |
 |3|Apply Interest (Page) ‐ Details section displays incorrect interest year |
 
 
