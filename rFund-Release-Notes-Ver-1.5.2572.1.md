@@ -27,7 +27,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 
 ||Description|
 |----|-----|
-|1| Additional exception clause against Benefit Connector Surcharge/Notional account extraction query to exclude all pending adjustments: (TrueUpRecord = 'N' Or TrueUpBillDate > 1900)|
+|*|*|
 
 
 
