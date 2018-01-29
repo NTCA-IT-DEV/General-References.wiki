@@ -59,7 +59,7 @@ rFund (R&S Funding) web application tool is developed for the NTCA R&S Staff. Th
 |-----|---------------|
 |1|**Bug 3436 (TFS Work Item#)** - Debit/Credit Surcharge (Page), Available Billing drop-down option now displays the list of available billing data from Benefit Connector and each item displays month(year).  The drop-down option is dated until December(2020) or up to 3 years.
 |2|**Bug 3436 (TFS Work Item#)** - Debit/Credit Surcharge (Page), Applied Billing Surcharge drop-down option now displays the list of previously applied surcharges dates, and each item displays month(year) or up to 3 years.|
-
+|3|**Bug 3438 (TFS Work Item#)** - Apply Interest (Page) ‐ Details section now displays the current year base on previously applied interest rate|
 
 
 
