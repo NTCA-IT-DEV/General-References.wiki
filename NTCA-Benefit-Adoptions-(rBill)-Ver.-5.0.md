@@ -42,6 +42,7 @@
 
 
 **Projection tab (new)**
+
 New tab added after the Model (and Prefund) tab to calculate and display a members plan costs over a ten year period, with various options for variable rate and soft freeze.
 Contains six panels for displaying and updating plan options and rates.
 
