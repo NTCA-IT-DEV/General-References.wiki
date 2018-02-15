@@ -41,10 +41,19 @@
 * * "What happens if my company prefunds and the value of the notional account last more than or less than the expected 12 year timeframe?"
 
 
-**Projection tab (new)**
+**Projection tab** (new)
 
 New tab added after the Model (and Prefund) tab to calculate and display a members plan costs over a ten year period, with various options for variable rate and soft freeze.
-Contains six panels for displaying and updating plan options and rates.
+
+* All data inputs will be populated with values from the "*Default" data model when first entering the page, which is data from the members current coverages, rates, and payroll.
+* Up to 20 different data models can be saved, and will expire after 60 days from the last saved date.
+* New models can be saved using the "Save As" button.
+* The current model can be saved using the "Save" button.
+* The current model can be deleted using the "Delete". After which the *Default will be loaded.
+* The *Default data model cannot be saved or deleted.
+* Saved data models (including the *Default) can be loaded by clicking the model name in the dropdown list.
+
+There are six panels for displaying and updating plan options and rates from the data model.
 
 * Company Data Summary
 * * Active Participants
@@ -94,7 +103,10 @@ Contains six panels for displaying and updating plan options and rates.
 * * Estimated Annual Plan Return
 * * * Rate of Return (%)
 
-Ten Year Projection panels with a row for each year, starting with next year (2019):
+There are four Ten Year Projection panels with a row for each year, starting with next year (2019).
+* All projections are automatically re-calculated when any data input is changed, and no errors exist.
+* If errors exist, a warning icon will appear in each projection panel with a popup message:
+"Changes have been made since the last projection calculation. Correct any errors and the projections will be recalculated."
 
 * Population Projections
 * * Year
@@ -116,7 +128,46 @@ Ten Year Projection panels with a row for each year, starting with next year (20
 
 * Notional Account Projections [Only displayed if member has prefunded]
 * * Year
-* * Projected Beginning Balance
+* * Projected Beginning Balance (First year uses the current notional balance value and projects applicable earnings and deductions to estimate the notional account beginning value for this projection.)
 * * Notional Account Deductions
 * * Projected Earnings
 * * Projected Ending Balance
+
+
+**R&S Program Summary Cost Projection** pop-up panel
+
+The cost summary can be displayed for a newly loaded or saved model, by clicking the "Cost Summary" button.
+
+The title is displayed along with the member number and name, and the model name and expire date at the top.
+
+The summary displays the cost for each of the ten years, and a total for the ten year period with the following data points:
+
+* Employer Contribution
+* Employee Contribution
+* Rule of 85 Contribution
+* PBGC Premium
+* Contribution Surcharge
+* Variable Rate Upcharge
+* Soft Freeze Upcharge
+* Total Cost
+
+* Allocated to Notional Account
+* Employee Contribution
+* Total Non-Employer Cost
+
+* Net Employer Cost
+* Annual Employer % Change
+
+* Assumptions:
+* * Initial Total Employee and Payroll Values
+* * Schedule I/II contribution rates
+* * Soft freeze is effective date (if applicable)
+* * Total employee growth rate
+* * Turnover rate
+* * Payroll growth rate
+* * Notional account is funding surcharge [and soft freeze upcharge] (if applicable)
+
+* Also included:
+* * Disclaimer
+* * Prepared date and time
+* * Print and Close buttons
