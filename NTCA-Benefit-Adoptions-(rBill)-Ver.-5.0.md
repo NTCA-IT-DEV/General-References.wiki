@@ -135,28 +135,24 @@ There are four Ten Year Projection panels with a row for each year, starting wit
 
 
 **R&S Program Summary Cost Projection** pop-up panel
+* The cost summary can be displayed for a newly loaded or saved model, by clicking the "Cost Summary" button.
+* The title is displayed along with the member number and name, and the model name and expire date at the top.
+* The summary displays the cost for each of the ten years, and a total for the ten year period with the following data points:
+* * Employer Contribution
+* * Employee Contribution
+* * Rule of 85 Contribution
+* * PBGC Premium
+* * Contribution Surcharge
+* * Variable Rate Upcharge
+* * Soft Freeze Upcharge
+* * Total Cost
 
-The cost summary can be displayed for a newly loaded or saved model, by clicking the "Cost Summary" button.
+* * Allocated to Notional Account
+* * Employee Contribution
+* * Total Non-Employer Cost
 
-The title is displayed along with the member number and name, and the model name and expire date at the top.
-
-The summary displays the cost for each of the ten years, and a total for the ten year period with the following data points:
-
-* Employer Contribution
-* Employee Contribution
-* Rule of 85 Contribution
-* PBGC Premium
-* Contribution Surcharge
-* Variable Rate Upcharge
-* Soft Freeze Upcharge
-* Total Cost
-
-* Allocated to Notional Account
-* Employee Contribution
-* Total Non-Employer Cost
-
-* Net Employer Cost
-* Annual Employer % Change
+* * Net Employer Cost
+* * Annual Employer % Change
 
 * Assumptions:
 * * Initial Total Employee and Payroll Values
