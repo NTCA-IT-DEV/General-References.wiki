@@ -1,4 +1,4 @@
-**Application Name:** NTCA Benefit Adoption Center Ver. 4.1.1 Release
+**Application Name:** NTCA Benefit Adoption Agreement System Ver. 4.1.1 Release
 
 **Location:** NCPROD
 
