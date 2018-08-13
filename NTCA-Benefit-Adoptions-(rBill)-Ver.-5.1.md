@@ -6,11 +6,11 @@
 
 **Version being retired:** 5.0
 
-**Application Build and location:** rBill 5.0 on Team Foundation Server
+**Application Build and location:** rBill 5.0 / aaCenter on Team Foundation Server
 
 **Version being released:** 5.1
 
-**Application Build and location:** rBill 5.0 on Team Foundation Server
+**Application Build and location:** rBill 5.0 / aaCenter51 on Team Foundation Server
 
 **Summary of Changes:**
 
