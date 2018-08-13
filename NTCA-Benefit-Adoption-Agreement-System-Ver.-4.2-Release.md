@@ -19,3 +19,7 @@
 * Added "Soft Freeze" to the list of Waiting Period options in Section D. Eligibility.
 
 * Incorporated new RSA Adoption Agreement PDF with "Soft Freeze" option in Section D. Eligibility.
+
+**Prefund Tab**
+
+* Fixed issue where large prefund amounts were getting truncated on the Acknowledgement letter.
